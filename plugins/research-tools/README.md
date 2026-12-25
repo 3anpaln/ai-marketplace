@@ -12,4 +12,6 @@ In Claude Code use `/research-tools:research-topic` or mention `@agent-research-
 
 Include the question, sources, and scope. For example, ask whether the installed web framework has a lifecycle callback and request citations to the installed package or its versioned docs. The agent inspects the workspace and can consult public sources when permitted. If a source is unavailable, it records the gap.
 
+By default, responses start with **Answer**. A single fact gets an inline citation. Multiple findings appear under **Evidence**. **Open questions** covers unresolved issues and source gaps only. You can request a different format.
+
 See [SDD sources](../../docs/sdd-sources.md) and the [changelog](CHANGELOG.md).
