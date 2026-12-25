@@ -1,0 +1,8 @@
+# Update these rules when review ownership changes.
+*                                  @3anpaln
+/.claude-plugin/                   @3anpaln
+/.agents/plugins/                  @3anpaln
+/plugins/                          @3anpaln
+/scripts/                          @3anpaln
+/.github/                          @3anpaln
+/SECURITY.md                       @3anpaln

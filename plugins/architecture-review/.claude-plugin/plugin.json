@@ -1,0 +1,10 @@
+{
+  "displayName": "Architecture Reviewer",
+  "name": "architecture-review",
+  "version": "1.0.0",
+  "description": "Review a design or implementation with an Architecture Reviewer and prioritize findings.",
+  "author": {
+    "name": "3anpaln"
+  },
+  "repository": "https://github.com/3anpaln/test-ai-marketplace"
+}

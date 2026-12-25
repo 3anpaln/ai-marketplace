@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "engineering-paved-path",
+  "version": "1.0.0",
+  "description": "Apply reusable guidance for React, Next.js, Fastify, architecture, testing, and defensive security.",
+  "author": {
+    "name": "3anpaln"
+  },
+  "repository": "https://github.com/3anpaln/test-ai-marketplace",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Engineering Paved Path"
+      }
+    }
+  }
+}
