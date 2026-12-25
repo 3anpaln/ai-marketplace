@@ -7,8 +7,8 @@ Turn a brief into a specification with testable acceptance criteria, approve a p
 ### Claude Code
 
 ```text
-claude plugin marketplace add 3anpaln/test-ai-marketplace
-claude plugin install sdd-engineering@test-ai-marketplace
+claude plugin marketplace add 3anpaln/ai-marketplace
+claude plugin install sdd-engineering@ai-marketplace
 claude plugin list
 ```
 
@@ -17,12 +17,12 @@ The install resolves Engineering Paved Path, Research Tools, and Architecture Re
 ### Codex
 
 ```text
-codex plugin marketplace add 3anpaln/test-ai-marketplace
-codex plugin add engineering-paved-path@test-ai-marketplace
-codex plugin add research-tools@test-ai-marketplace
-codex plugin add architecture-review@test-ai-marketplace
-codex plugin add sdd-engineering@test-ai-marketplace
-codex plugin list --marketplace test-ai-marketplace --json
+codex plugin marketplace add 3anpaln/ai-marketplace
+codex plugin add engineering-paved-path@ai-marketplace
+codex plugin add research-tools@ai-marketplace
+codex plugin add architecture-review@ai-marketplace
+codex plugin add sdd-engineering@ai-marketplace
+codex plugin list --marketplace ai-marketplace --json
 ```
 
 Check that all four appear under `installed` at compatible `1.x` versions. From the marketplace checkout matching those versions, copy the files below into the **consuming project** at `.codex/agents/`. Create the destination if needed. Compare same-named files before replacing them. Repeat the copy for changed roles when you update their package, then open a fresh Codex session with the project trusted.

@@ -1,6 +1,6 @@
 {
   "name": "ai-marketplace",
-  "interface": { "displayName": "Test AI Marketplace" },
+  "interface": { "displayName": "AI Marketplace" },
   "plugins": [
     {
       "name": "review-tools",

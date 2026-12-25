@@ -32,11 +32,11 @@ Use the same PowerShell helper for a patch, minor, major, or explicit higher `MA
 Use a clean client profile or disposable environment. Replace `candidate-ref` with a branch or tag containing the proposed release. The commands below use the sample plugin ID.
 
 ```text
-claude plugin marketplace add "3anpaln/test-ai-marketplace#candidate-ref"
-claude plugin install review-tools@test-ai-marketplace
+claude plugin marketplace add "3anpaln/ai-marketplace#candidate-ref"
+claude plugin install review-tools@ai-marketplace
 claude plugin list
-codex plugin marketplace add 3anpaln/test-ai-marketplace --ref candidate-ref
-codex plugin add review-tools@test-ai-marketplace
+codex plugin marketplace add 3anpaln/ai-marketplace --ref candidate-ref
+codex plugin add review-tools@ai-marketplace
 codex plugin list
 ```
 
@@ -59,19 +59,19 @@ A catalog refresh updates the client's view of the Git marketplace. Verify the i
 Claude Code
 
 ```text
-claude plugin marketplace update test-ai-marketplace
-claude plugin update review-tools@test-ai-marketplace
+claude plugin marketplace update ai-marketplace
+claude plugin update review-tools@ai-marketplace
 claude plugin list
 ```
 
 Codex
 
 ```text
-codex plugin marketplace upgrade test-ai-marketplace
-codex plugin list --marketplace test-ai-marketplace --json
+codex plugin marketplace upgrade ai-marketplace
+codex plugin list --marketplace ai-marketplace --json
 ```
 
-Check the Codex `installed` entries for the expected version. If the catalog refresh leaves the old installed copy in place, install the refreshed entry with `codex plugin add review-tools@test-ai-marketplace` and check again. Start a new session or task in each client and exercise the changed skill. [Claude Code update instructions](https://code.claude.com/docs/en/plugins/host-marketplace#keep-users-up-to-date) · [Codex CLI reference](https://learn.chatgpt.com/docs/cli/reference#codex-plugin-marketplace)
+Check the Codex `installed` entries for the expected version. If the catalog refresh leaves the old installed copy in place, install the refreshed entry with `codex plugin add review-tools@ai-marketplace` and check again. Start a new session or task in each client and exercise the changed skill. [Claude Code update instructions](https://code.claude.com/docs/en/plugins/host-marketplace#keep-users-up-to-date) · [Codex CLI reference](https://learn.chatgpt.com/docs/cli/reference#codex-plugin-marketplace)
 
 ## Roll back or respond to an incident
 
