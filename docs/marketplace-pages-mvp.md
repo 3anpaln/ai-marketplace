@@ -6,9 +6,9 @@ Users can search the marketplace by task or artifact name, browse results by typ
 
 The MVP includes plugins, skills, agents, and standalone user guides and examples. “Repository-wide” means every eligible artifact and user-facing document in the checked-out revision, as defined below.
 
-The site is restricted to people with read access to the marketplace repository. This applies to the catalog, detail pages, search index, and published supporting assets.
+The catalog, detail pages, search index, and published supporting assets are available to anyone on the public GitHub Pages site.
 
-The catalog is isolated under `catalog/` on the published site. Its source project lives in [`site/`](../site/README.md). Relative links support repository project URLs and private Pages domains. If the destination has an existing site, its Pages build includes the generated catalog subdirectory in the same deployment.
+The catalog is isolated under `catalog/` on the published site. Its source project lives in [`site/`](../site/README.md). Relative links support repository project URLs and custom domains. If the destination has an existing site, its Pages build includes the generated catalog subdirectory in the same deployment.
 
 ## Verified repository layout
 
@@ -54,9 +54,7 @@ The discovery and supporting-text rules form an allowlist. Apply these exclusion
 3. Exclude all other paths and file formats by default. In the current tree this excludes `.github/`, `.idea/`, root maintainer and release docs, `docs/plugin-guidelines.md`, and this specification. It also excludes executable source, hooks and MCP configuration, arbitrary JSON and YAML, and binary files from search and document rendering.
 4. Publish generated pages, the generated search index, and site assets. Source images referenced by included documents may be copied only if they are regular `.png`, `.jpg`, `.jpeg`, `.gif`, or `.webp` files under that document's owning package or standalone guide/example tree and pass the path exclusions. They are absent from the text index. Disable raw HTML in repository Markdown and drop unsafe URL schemes. Render code blocks as text. Resolve links to included documents locally and link to the checked-out GitHub revision for explicitly linked repository files outside the published set.
 
-Treat every byte in the Pages artifact, including the index and supporting excerpts, as visible to repository readers. GitHub serves those files through a privately published project site. Use a private or internal repository in an eligible GitHub Enterprise Cloud organization, with repository read permissions matching the intended audience. [GitHub Pages access control](https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/about-privately-published-github-pages-sites)
-
-**Launch blocker.** The current remote, [`3anpaln/test-ai-marketplace`](https://github.com/3anpaln/test-ai-marketplace), is public and personally owned. A repository administrator must designate an eligible organization repository as the marketplace source and verify that private Pages is available there before enabling deployment. Use that repository's permissions and actual Pages URL for launch, and generate source links against that repository. Keep deployment disabled until the prerequisite is met.
+Treat every byte in the Pages artifact, including the index and supporting excerpts, as public. Apply the same publication allowlist to search data, detail pages, and assets.
 
 ## Search and result cards
 
@@ -78,8 +76,8 @@ Generate a real `index.html` at each detail route so links can be opened or refr
 
 1. **Validate pull requests.** Keep the existing **Validate marketplace** job. Add a Pages build check that runs with read-only repository access and builds the site from the PR checkout. The check runs the marketplace validator, verifies discovery and ownership, and checks route uniqueness, generated links and assets, and index/page consistency. A PR build does not publish.
 2. **Build from `main`.** Trigger publication on pushes to `main` and allow a manual rerun from `main`. Use the same validation and generator as the PR check. Produce a static catalog, index, and detail pages from one commit. Include its SHA in build metadata and use it in GitHub source links. Serve the same version of the index and pages, with a content-versioned index asset to prevent stale results pointing to changed pages.
-3. **Deploy the validated artifact.** Use GitHub Actions as the Pages publishing source. The [Pages workflow](../.github/workflows/catalog-pages.yml) uses `actions/upload-pages-artifact` and `actions/deploy-pages`. Limit publication to `main`, require repository opt-in, and verify private Pages visibility before deploying. Use the `github-pages` environment and grant `pages: write` and `id-token: write` only to the deployment job. Serialize production deployments. A failed build never uploads a deployable artifact or replaces the published site. [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
-4. **Verify after deployment.** Using an account with repository read access, open the catalog and a detail URL under the configured site base. Confirm a known search returns the expected cards and that source links identify the deployed revision. In a signed-out session and with a signed-in account lacking repository access, request the catalog, a detail URL, and the search index URL directly. Each request must require sign-in or deny access without serving the content.
+3. **Deploy the validated artifact.** Use GitHub Actions as the Pages publishing source. The [Pages workflow](../.github/workflows/catalog-pages.yml) uses `actions/upload-pages-artifact` and `actions/deploy-pages`. Publish from `main` in a public repository and verify that Pages is public with GitHub Actions as its source. Use the `github-pages` environment and grant `pages: write` and `id-token: write` only to the deployment job. Serialize production deployments. A failed build never uploads a deployable artifact or replaces the published site. [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+4. **Verify after deployment.** While signed out, open the catalog, a detail URL, and the search index under the configured site base. Confirm a known search returns the expected cards and that source links identify the deployed revision.
 
 ## Acceptance criteria
 
@@ -91,7 +89,7 @@ Generate a real `index.html` at each detail route so links can be opened or refr
 | Add a matching phrase only to a test fixture, an unlisted package, or a maintainer doc | No result, excerpt, or published asset contains that fixture or document. |
 | Search the exact name `review-changes` or enter `I need a skill to review a Git diff` | The exact-name result ranks first. The task phrase returns the skill, and selecting **Skills** shows only skill results. |
 | Share a filtered URL, navigate Back from a result, or refresh a detail page | The state or page is restored under the GitHub Pages base path. |
-| Request the site or the search index directly with and without repository read access | A repository reader can load both. A signed-out visitor or a signed-in account without read access receives a sign-in prompt or access denial. |
+| Request the catalog, a detail page, and the search index while signed out | All three load without GitHub authentication. |
 | Add a future guide under `docs/guides/` | The next validated deployment includes a guide card and detail page, and the guide is searchable. |
 | Remove an eligible item or introduce invalid metadata | A valid removal deletes the associated card, page, and index entry together. Invalid metadata fails the build before publication. |
 

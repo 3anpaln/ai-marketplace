@@ -32,13 +32,11 @@ jobs:
           npm ci
           npm test
           npm run build
-      - name: Upload private Pages candidate
+      - name: Upload public Pages artifact
         if: >-
           github.event_name != 'pull_request' &&
           github.ref == 'refs/heads/main' &&
-          github.event.repository.private == true &&
-          github.event.repository.owner.type == 'Organization' &&
-          vars.CATALOG_PRIVATE_PAGES == 'true'
+          github.event.repository.private == false
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: site/dist
@@ -48,9 +46,7 @@ jobs:
     if: >-
       github.event_name != 'pull_request' &&
       github.ref == 'refs/heads/main' &&
-      github.event.repository.private == true &&
-      github.event.repository.owner.type == 'Organization' &&
-      vars.CATALOG_PRIVATE_PAGES == 'true'
+      github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -63,10 +59,14 @@ jobs:
       name: github-pages
       url: ${{ steps.catalog-url.outputs.url }}
     steps:
-      - name: Require a private Pages site
+      - name: Require a public GitHub Actions Pages site
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.public == false and .build_type == "workflow"' | grep -qx true
+        run: |
+          if ! gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.public == true and .build_type == "workflow"' | grep -qx true; then
+            echo "::error::Enable public Pages with GitHub Actions as the source in Settings > Pages."
+            exit 1
+          fi
       - name: Deploy catalog
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

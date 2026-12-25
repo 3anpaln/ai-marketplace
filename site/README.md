@@ -1,6 +1,6 @@
 # Marketplace catalog site
 
-The catalog lives at **/catalog/** under the GitHub Pages site URL. For a project site at https://owner.github.io/repository/, open https://owner.github.io/repository/catalog/. All site links and assets use relative paths, so the same output also works at the root of a private Pages domain.
+The catalog lives at **/catalog/** under the public GitHub Pages site URL. For a project site at https://owner.github.io/repository/, open https://owner.github.io/repository/catalog/. All site links and assets use relative paths so they also work on a custom domain.
 
 The UI follows the supplied Catalog design. It uses IBM Plex Sans and Mono, the dark and light palettes, a compact search toolbar, color-coded cards and filters, and static detail pages. The design export's sample data and browser runtime have been replaced with generated repository data and local assets.
 
@@ -21,13 +21,12 @@ Working-tree preview links still point to the current commit on GitHub. Uncommit
 
 The generated site is in dist/catalog/. GitHub requires the workflow entry point in .github/workflows/catalog-pages.yml. The generator, UI, dependencies, and preview server live in this directory. See the [MVP specification](../docs/marketplace-pages-mvp.md) for artifact discovery and publication rules.
 
-## Deploy privately
+## Deploy publicly
 
-Choose a private or internal project repository in a GitHub Enterprise Cloud organization. The publishing repository's read permissions determine who can access the catalog and its search index. The current public, personally owned remote is ineligible for private Pages. [GitHub Pages access control](https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/about-privately-published-github-pages-sites)
+The catalog, detail pages, search index, and supporting files are public once deployed.
 
-1. A repository administrator confirms that the intended teams and users have read access.
-2. In **Settings → Pages**, set the publishing source to **GitHub Actions** and the site visibility to **Private**. In **Settings → Environments**, allow deployment from `main` in the `github-pages` environment.
-3. After confirming private visibility, set the repository Actions variable `CATALOG_PRIVATE_PAGES` to `true`. Push or merge the catalog and workflow to `main`, or run the **Marketplace catalog** workflow manually from `main` if the files are already there. The workflow checks Pages visibility before deploying. Pull requests build and validate the catalog.
-4. Open the deployment URL posted by the workflow, which ends in `/catalog/`. Use a repository reader to check the catalog, a detail page, and the search index. Request all three URLs directly while signed out and as a signed-in user without read access to confirm GitHub denies access.
+1. In the public repository's **Settings → Pages**, set the publishing source to **GitHub Actions**. In **Settings → Environments**, allow deployment from `main` in the `github-pages` environment. [Configure the Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+2. Push or merge the catalog and workflow to `main`, or run **Marketplace catalog** manually from `main` if the files are already there. The workflow checks that Pages is public and uses GitHub Actions before deploying. Pull requests build and validate the catalog.
+3. Open the deployment URL posted by the workflow, which ends in `/catalog/`. While signed out, open the catalog and a detail page, run a known search, and verify the search index URL loads.
 
-GitHub Pages serves a single deployment per repository. If the destination already publishes a website, incorporate the generated dist/catalog/ directory into that site's existing Pages artifact at catalog/ and apply the same private visibility check in its deployment job. The standalone catalog workflow uploads the catalog tree, a root redirect to catalog/, and its Pages marker.
+GitHub Pages serves a single deployment per repository. If the destination already publishes a website, incorporate the generated `dist/catalog/` directory into that site's existing Pages artifact at `catalog/`. The standalone catalog workflow uploads the catalog tree, a root redirect to `catalog/`, and its Pages marker.
