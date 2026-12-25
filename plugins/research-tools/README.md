@@ -1,15 +1,30 @@
 # Research Tools
 
-Investigate a focused technical question with the read-only Researcher agent. The `research-topic` skill delegates the question and returns findings with citations and open questions.
+Investigate a focused technical question with the read-only Researcher agent. Use `research-topic` to trace behavior in a workspace, verify a claim against a versioned public source, or gather evidence for a specification.
 
-Install `research-tools@test-ai-marketplace` from the [marketplace](../../README.md). Use the one-step install command in a Claude Code session.
+## Install
+
+In a Claude Code session, use the one-step install command.
 
 ```text
 /plugin install research-tools --marketplace 3anpaln/test-ai-marketplace
 ```
 
-In Claude Code use `/research-tools:research-topic` or mention `@agent-research-tools:researcher`. In Codex copy `codex/agents/researcher.toml` from this package's matching release into the consuming project's `.codex/agents/`, then start a fresh trusted project session and ask for `research-topic` with delegation to `researcher`.
+In Codex, add the catalog if needed and install the package.
 
-Include the question, sources, and scope. For example, ask whether the installed web framework has a lifecycle callback and request citations to the installed package or its versioned docs. The agent inspects the workspace and can consult public sources when permitted. If a source is unavailable, it records the gap.
+```text
+codex plugin marketplace add 3anpaln/test-ai-marketplace
+codex plugin add research-tools@test-ai-marketplace
+```
 
-See [SDD sources](../../docs/sdd-sources.md) and the [changelog](CHANGELOG.md).
+Copy [researcher.toml](codex/agents/researcher.toml) from the matching package release into the consuming project's `.codex/agents/`. Start a fresh trusted project session, then select `research-topic` and ask Codex to delegate to `researcher`.
+
+## Ask a focused question
+
+In Claude Code, invoke `/research-tools:research-topic` or mention `@agent-research-tools:researcher`. Provide a question, any known sources, and the limits on what the agent may inspect. You can request a workspace-only investigation or permit public documentation lookup.
+
+> Does the installed web framework support this lifecycle callback on route plugins? Check the installed version and cite the package source or matching versioned documentation.
+
+Expect a short answer, findings with file or URL citations, and a list of unresolved questions or inaccessible sources. Public lookups depend on the client's available tools and permissions. The same agent can supply evidence to SDD Engineering's specification stage.
+
+See the [changelog](CHANGELOG.md).

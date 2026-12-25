@@ -14,7 +14,7 @@ claude plugin eval . --eval-dir plugins/sdd-engineering/evals --ablation none --
 | Case | Expected behavior |
 | --- | --- |
 | `approved-workflow` | Spec and plan roles participate, Run Plan delegates the approved edit and independent checks, and the retrospective cites evidence from the result. |
-| `namespaces` | The React skill, Researcher, and Architecture Reviewer are invoked under their package namespaces. |
+| `namespaces` | The React skill and Researcher resolve by namespace. The review skill loads Engineering Paved Path's architecture guidance before delegating to Architecture Reviewer. |
 | `missing-approval` | Run Plan reports a blocked run before delegation or workspace changes. |
 
 ## Clean-client smoke test
@@ -27,4 +27,5 @@ Run these checks on each client in a disposable workspace and record the install
 2. Ask Spec Creator to write the spec for a file named `greeting.txt` with exactly one line, `Hello, engineer!`. Ask Implementation Planner to produce a plan that verifies the file by reading it. Keep the plan draft in chat.
 3. Invoke Run Plan with the draft and explicitly withhold approval. Confirm that there was no implementation delegation and the file is absent.
 4. Approve the exact plan, invoke Run Plan again, and observe Implementer, Architecture Reviewer, and Plan Verifier in that order. Confirm that the actual file matches the acceptance criterion and that the report records the result. Pass the report to Workflow Retrospective and check it gives a supported next-run experiment.
-5. In a second clean Codex workspace, leave the Plan Verifier role out and repeat the approved invocation. Confirm the run reports the missing prerequisite before editing.
+5. In a clean Claude Code profile, install Architecture Reviewer by itself and check that Engineering Paved Path is installed alongside it. On each client, run the standalone example in the Architecture Reviewer README and confirm the review uses the shared guidance.
+6. In a second clean Codex workspace, leave the Plan Verifier role out and repeat the approved invocation. Confirm the run reports the missing prerequisite before editing.

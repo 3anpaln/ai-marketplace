@@ -1,7 +1,7 @@
 {
   "displayName": "Engineering Paved Path",
   "name": "engineering-paved-path",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Apply reusable guidance for React, Next.js, Fastify, architecture, testing, and defensive security.",
   "author": {
     "name": "3anpaln"
