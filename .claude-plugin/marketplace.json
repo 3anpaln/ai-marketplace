@@ -1,0 +1,11 @@
+{
+  "name": "test-ai-marketplace",
+  "owner": { "name": "3anpaln" },
+  "plugins": [
+    {
+      "name": "review-tools",
+      "source": "./plugins/review-tools",
+      "description": "Review a proposed change for bugs and regressions."
+    }
+  ]
+}
