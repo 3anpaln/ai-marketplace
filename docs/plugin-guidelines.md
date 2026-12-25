@@ -25,6 +25,8 @@ For Codex, use a catalog entry with the same plugin ID, a `source` object contai
 
 Claude Code can load optional `agents/*.md`, `commands/*.md`, `hooks/hooks.json`, and `.mcp.json` from the package. Prefer skills for new shared workflows. Portable Codex packages use `mcp.json` for MCP servers and configure OpenAI-specific options in `extensions.com.openai` in the root manifest. Check feature support on each client you list. [Claude Code manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference#standard-layout) · [OpenAI packaging guide](https://developers.openai.com/plugins/build/plugins#plugin-structure)
 
+For packages with Codex custom roles, ship reviewed TOML definitions under `codex/agents/` and document copying them into the consuming project's `.codex/agents/` from the matching release. Include a skill that exposes the intended workflow, and verify delegation to the project role in a clean session. [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents)
+
 ## Manifest fields
 
 These fields are required by this repository's validator for each shipped manifest.

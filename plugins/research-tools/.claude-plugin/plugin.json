@@ -1,0 +1,10 @@
+{
+  "displayName": "Research Tools",
+  "name": "research-tools",
+  "version": "1.0.0",
+  "description": "Investigate a technical question with a read-only Researcher and cite the evidence.",
+  "author": {
+    "name": "3anpaln"
+  },
+  "repository": "https://github.com/3anpaln/test-ai-marketplace"
+}

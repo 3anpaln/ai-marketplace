@@ -2,6 +2,8 @@
 
 A Git marketplace for Claude Code and Codex. [Review Tools](plugins/review-tools/README.md) provides a shared skill for reviewing a Git diff or pasted patch.
 
+[SDD Engineering](plugins/sdd-engineering/README.md) runs a spec-driven workflow using [Engineering Paved Path](plugins/engineering-paved-path/README.md) for shared skills, [Research Tools](plugins/research-tools/README.md) for technical research, and [Architecture Reviewer](plugins/architecture-review/README.md) for design and implementation review.
+
 ## Install
 
 Claude Code
