@@ -1,0 +1,77 @@
+name: Marketplace catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Validate marketplace packages
+        shell: pwsh
+        run: ./scripts/validate-marketplace.ps1
+      - name: Validate and build catalog
+        working-directory: site
+        run: |
+          npm ci
+          npm test
+          npm run build
+      - name: Upload private Pages candidate
+        if: >-
+          github.event_name != 'pull_request' &&
+          github.ref == 'refs/heads/main' &&
+          github.event.repository.private == true &&
+          github.event.repository.owner.type == 'Organization' &&
+          vars.CATALOG_PRIVATE_PAGES == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+
+  deploy:
+    needs: build
+    if: >-
+      github.event_name != 'pull_request' &&
+      github.ref == 'refs/heads/main' &&
+      github.event.repository.private == true &&
+      github.event.repository.owner.type == 'Organization' &&
+      vars.CATALOG_PRIVATE_PAGES == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: catalog-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.catalog-url.outputs.url }}
+    steps:
+      - name: Require a private Pages site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.public == false and .build_type == "workflow"' | grep -qx true
+      - name: Deploy catalog
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Record catalog URL
+        id: catalog-url
+        env:
+          PAGES_URL: ${{ steps.deployment.outputs.page_url }}
+        run: printf 'url=%s/catalog/\n' "${PAGES_URL%/}" >> "$GITHUB_OUTPUT"
