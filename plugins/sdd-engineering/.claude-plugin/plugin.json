@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Create a specification and carry an approved implementation plan through review, verification, and retrospective.",
   "author": { "name": "3anpaln" },
-  "repository": "https://github.com/3anpaln/test-ai-marketplace",
+  "repository": "https://github.com/3anpaln/ai-marketplace",
   "dependencies": [
     { "name": "engineering-paved-path", "version": "^1.0.0" },
     { "name": "research-tools", "version": "^1.0.0" },

@@ -1,11 +1,11 @@
 # Engineering Paved Path
 
-Reusable engineering guidance for Claude Code and Codex. Install `engineering-paved-path@test-ai-marketplace` from the [marketplace](../../README.md). The package is also an SDD Engineering dependency.
+Reusable engineering guidance for Claude Code and Codex. Install `engineering-paved-path@ai-marketplace` from the [marketplace](../../README.md). The package is also an SDD Engineering dependency.
 
 Use the one-step install command in a Claude Code session.
 
 ```text
-/plugin install engineering-paved-path --marketplace 3anpaln/test-ai-marketplace
+/plugin install engineering-paved-path --marketplace 3anpaln/ai-marketplace
 ```
 
 | Skill | Use it for |

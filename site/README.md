@@ -17,7 +17,7 @@ npm run preview
 
 Open http://127.0.0.1:4173/catalog/. This preview includes local changes and eligible untracked marketplace files. GitHub Actions uses `npm run build` to read regular files from the checked-out Git commit.
 
-Working-tree preview links still point to the current commit on GitHub. Uncommitted documents may only be available in the preview. Set CATALOG_PREVIEW_PREFIX to /test-ai-marketplace to test the same output under a repository subpath.
+Working-tree preview links still point to the current commit on GitHub. Uncommitted documents may only be available in the preview. Set CATALOG_PREVIEW_PREFIX to /ai-marketplace to test the same output under a repository subpath.
 
 The generated site is in dist/catalog/. GitHub requires the workflow entry point in .github/workflows/catalog-pages.yml. The generator, UI, dependencies, and preview server live in this directory. See the [MVP specification](../docs/marketplace-pages-mvp.md) for artifact discovery and publication rules.
 

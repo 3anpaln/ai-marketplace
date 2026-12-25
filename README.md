@@ -1,4 +1,4 @@
-# Test AI Marketplace
+# AI Marketplace
 
 A Git marketplace for Claude Code and Codex. [Review Tools](plugins/review-tools/README.md) provides a shared skill for reviewing a Git diff or pasted patch.
 
@@ -10,7 +10,7 @@ Claude Code
 
 ```text
 claude plugin marketplace add 3anpaln/ai-marketplace
-claude plugin install review-tools@test-ai-marketplace
+claude plugin install review-tools@ai-marketplace
 ```
 
 Start a new session and run `/review-tools:review-changes`.
@@ -19,7 +19,7 @@ Codex
 
 ```text
 codex plugin marketplace add 3anpaln/ai-marketplace
-codex plugin add review-tools@test-ai-marketplace
+codex plugin add review-tools@ai-marketplace
 ```
 
 Start a new task and ask Codex to use `review-changes` to review your current diff. Use a client version that supports these CLI commands. A private checkout requires Git credentials with access to the repository.
@@ -29,9 +29,9 @@ To test an unpublished local checkout, pass its repository root to the marketpla
 ## Update
 
 ```text
-claude plugin marketplace update test-ai-marketplace
-claude plugin update review-tools@test-ai-marketplace
-codex plugin marketplace upgrade test-ai-marketplace
+claude plugin marketplace update ai-marketplace
+claude plugin update review-tools@ai-marketplace
+codex plugin marketplace upgrade ai-marketplace
 ```
 
 Start a fresh session or task after updating, and use `claude plugin list` or `codex plugin list` to check the installation.
