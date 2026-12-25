@@ -1,5 +1,5 @@
 {
-  "name": "test-ai-marketplace",
+  "name": "ai-marketplace",
   "interface": { "displayName": "Test AI Marketplace" },
   "plugins": [
     {

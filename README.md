@@ -9,7 +9,7 @@ A Git marketplace for Claude Code and Codex. [Review Tools](plugins/review-tools
 Claude Code
 
 ```text
-claude plugin marketplace add 3anpaln/test-ai-marketplace
+claude plugin marketplace add 3anpaln/ai-marketplace
 claude plugin install review-tools@test-ai-marketplace
 ```
 
@@ -18,7 +18,7 @@ Start a new session and run `/review-tools:review-changes`.
 Codex
 
 ```text
-codex plugin marketplace add 3anpaln/test-ai-marketplace
+codex plugin marketplace add 3anpaln/ai-marketplace
 codex plugin add review-tools@test-ai-marketplace
 ```
 
