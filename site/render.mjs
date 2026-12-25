@@ -26,6 +26,12 @@ export function textForSearch(body) {
     .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 }
 
+function renderCopyableCode(text, label) {
+  const accessibleName = label ? ' aria-label="' + e(label) + '"' : "";
+  return '<div class="code-block"><pre><code>' + e(text) +
+    '</code></pre><button type="button" data-copy-code' + accessibleName + '>Copy</button></div>\n';
+}
+
 export function renderMarkdown(document, resolveUrl, prefix) {
   if (!document.path.endsWith(".md")) return "<pre>" + e(document.body) + "</pre>";
   const renderer = new Renderer();
@@ -49,8 +55,7 @@ export function renderMarkdown(document, resolveUrl, prefix) {
     return url ? '<img src="' + e(url) + '" alt="' + e(text) + '"' +
       (title ? ' title="' + e(title) + '"' : "") + ' loading="lazy">' : e(text);
   };
-  renderer.code = ({ text }) => '<div class="code-block"><pre><code>' + e(text) +
-    '</code></pre><button type="button" data-copy-code>Copy</button></div>\n';
+  renderer.code = ({ text }) => renderCopyableCode(text);
   return new Marked({ renderer, gfm: true }).parse(document.body);
 }
 
@@ -85,6 +90,18 @@ function shell({ title, repository, revision, base, content, index }) {
     '</dialog><div class="sr-only" id="feedback" role="status"></div></body></html>\n';
 }
 
+function renderMarketplaceSetup(repository) {
+  const url = new URL(repository);
+  const source = url.hostname === "github.com" ? url.pathname.slice(1) : repository;
+  const commands = [["Claude Code", "claude"], ["Codex", "codex"]].map(([client, cli]) =>
+    '<div class="setup-client"><h3>' + client + '</h3>' +
+    renderCopyableCode(cli + " plugin marketplace add " + source, "Copy " + client + " command") + '</div>'
+  ).join("");
+  return '<section class="marketplace-setup" id="add-marketplace" aria-labelledby="setup-heading">' +
+    '<h2 id="setup-heading">Add the marketplace</h2><p>Run the command for your client once in a terminal.</p>' +
+    '<div class="setup-grid">' + commands + '</div></section>';
+}
+
 export function renderHome({ repository, revision, index, entries }) {
   const types = Object.entries(labels);
   const stats = types.map(([type, [, plural]]) => '<a class="stat" data-type="' + type + '" href="?type=' + type +
@@ -98,6 +115,7 @@ export function renderHome({ repository, revision, index, entries }) {
     searchField("hero-search", "./", 'Try "review a Git diff"') +
     '<div class="chips"><a href="?q=review+changes">#review changes</a><a href="?q=git+diff">#git diff</a>' +
     '<a href="?q=install">#install</a></div></section>' +
+    renderMarketplaceSetup(repository) +
     '<nav class="stats" id="stats" aria-label="Browse by type">' + stats + '</nav>' +
     '<div class="catalog-layout"><aside class="filters"><div class="filter-head"><h2>Filters</h2>' +
     '<a href="./" id="reset-type">Reset</a></div><nav aria-label="Artifact type" id="filters">' + filters + '</nav></aside>' +

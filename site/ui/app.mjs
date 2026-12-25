@@ -168,6 +168,7 @@ function startCatalog() {
   function render() {
     const browsing = !state.q && state.type === "all";
     document.querySelector("#hero").hidden = !browsing;
+    document.querySelector("#add-marketplace").hidden = !browsing;
     document.querySelector("#stats").hidden = !browsing;
     document.querySelector("#results-heading").textContent = state.q ? "Search results" : "Artifacts";
     for (const form of forms) form.querySelector("input").value = state.q;
