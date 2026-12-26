@@ -1,0 +1,700 @@
+{
+  "package": "sdd-engineering@1.1.0",
+  "publicReleaseCommit": "2c7626b9dcc1819fe4b52f25bfb139b5a90a53d8",
+  "testedPackageSnapshot": "e2d0ca05e8840a8a14150e9dbfaa07fef315ad1a",
+  "model": "gpt-6.2-sol",
+  "pricing": "Standard API-equivalent estimate, not actual subscription billing. Estimates cover recorded token usage from accessible Codex rollouts, including separately recorded subagents.",
+  "attempts": [
+    {
+      "series": "initial",
+      "attempt": "p1-baseline",
+      "condition": "baseline",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "measuredModelRequests": 10,
+      "measuredAgentThreads": 3,
+      "discoveredAgentThreads": 3,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 161740,
+        "cached_input_tokens": 146311,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 893,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": 0.054419
+    },
+    {
+      "series": "initial",
+      "attempt": "p1-optimized",
+      "condition": "optimized",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "optimizedHandoffs": [],
+      "measuredModelRequests": 0,
+      "measuredAgentThreads": 1,
+      "discoveredAgentThreads": 1,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": null
+    },
+    {
+      "series": "initial",
+      "attempt": "p2-baseline",
+      "condition": "baseline",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "measuredModelRequests": 0,
+      "measuredAgentThreads": 1,
+      "discoveredAgentThreads": 1,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": null
+    },
+    {
+      "series": "initial",
+      "attempt": "p2-optimized",
+      "condition": "optimized",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "optimizedHandoffs": [],
+      "measuredModelRequests": 8,
+      "measuredAgentThreads": 3,
+      "discoveredAgentThreads": 3,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 129531,
+        "cached_input_tokens": 115871,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 651,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": 0.045417
+    },
+    {
+      "series": "initial",
+      "attempt": "p3-baseline",
+      "condition": "baseline",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "measuredModelRequests": 0,
+      "measuredAgentThreads": 1,
+      "discoveredAgentThreads": 1,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": null
+    },
+    {
+      "series": "initial",
+      "attempt": "p3-optimized",
+      "condition": "optimized",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "optimizedHandoffs": [],
+      "measuredModelRequests": 0,
+      "measuredAgentThreads": 1,
+      "discoveredAgentThreads": 1,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": null
+    },
+    {
+      "series": "initial",
+      "attempt": "p4-baseline",
+      "condition": "baseline",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "measuredModelRequests": 0,
+      "measuredAgentThreads": 1,
+      "discoveredAgentThreads": 1,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": null
+    },
+    {
+      "series": "initial",
+      "attempt": "p4-optimized",
+      "condition": "optimized",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "optimizedHandoffs": [],
+      "measuredModelRequests": 0,
+      "measuredAgentThreads": 1,
+      "discoveredAgentThreads": 1,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": null
+    },
+    {
+      "series": "initial",
+      "attempt": "p5-baseline",
+      "condition": "baseline",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "measuredModelRequests": 0,
+      "measuredAgentThreads": 1,
+      "discoveredAgentThreads": 1,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": null
+    },
+    {
+      "series": "initial",
+      "attempt": "p5-optimized",
+      "condition": "optimized",
+      "result": "blocked by account usage limit",
+      "workflowPassed": false,
+      "quota": true,
+      "evidence": {
+        "rolePass": false,
+        "skillsRead": [],
+        "validGreeting": false,
+        "table": false,
+        "verified": false,
+        "nativeRunCompleted": false
+      },
+      "optimizedHandoffs": [],
+      "measuredModelRequests": 0,
+      "measuredAgentThreads": 1,
+      "discoveredAgentThreads": 1,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": null
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p1-baseline",
+      "condition": "baseline",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "workflow-retro",
+          "run-plan"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "measuredModelRequests": 28,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 500448,
+        "cached_input_tokens": 472092,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3286,
+        "reasoning_output_tokens": 11
+      },
+      "estimatedApiEquivalentUsd": 0.136781
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p1-optimized",
+      "condition": "optimized",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "optimizedHandoffs": [
+        {
+          "role": "architecture-reviewer",
+          "wordCountVerified": false
+        },
+        {
+          "role": "plan-verifier",
+          "wordCountVerified": false
+        }
+      ],
+      "measuredModelRequests": 32,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 591896,
+        "cached_input_tokens": 556522,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4896,
+        "reasoning_output_tokens": 8
+      },
+      "estimatedApiEquivalentUsd": 0.17536
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p2-baseline",
+      "condition": "baseline",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "workflow-retro",
+          "run-plan"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "measuredModelRequests": 28,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 490945,
+        "cached_input_tokens": 460978,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3480,
+        "reasoning_output_tokens": 9
+      },
+      "estimatedApiEquivalentUsd": 0.140832
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p2-optimized",
+      "condition": "optimized",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "optimizedHandoffs": [
+        {
+          "role": "architecture-reviewer",
+          "wordCountVerified": false
+        },
+        {
+          "role": "plan-verifier",
+          "wordCountVerified": false
+        }
+      ],
+      "measuredModelRequests": 32,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 596895,
+        "cached_input_tokens": 565378,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4247,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": 0.162042
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p3-baseline",
+      "condition": "baseline",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "measuredModelRequests": 21,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 362058,
+        "cached_input_tokens": 338099,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2599,
+        "reasoning_output_tokens": 15
+      },
+      "estimatedApiEquivalentUsd": 0.107718
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p3-optimized",
+      "condition": "optimized",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "optimizedHandoffs": [
+        {
+          "role": "architecture-reviewer",
+          "wordCountVerified": false
+        },
+        {
+          "role": "plan-verifier",
+          "wordCountVerified": false
+        }
+      ],
+      "measuredModelRequests": 36,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 678865,
+        "cached_input_tokens": 643865,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4871,
+        "reasoning_output_tokens": 25
+      },
+      "estimatedApiEquivalentUsd": 0.183096
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p4-baseline",
+      "condition": "baseline",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "measuredModelRequests": 32,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 587607,
+        "cached_input_tokens": 558079,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4034,
+        "reasoning_output_tokens": 17
+      },
+      "estimatedApiEquivalentUsd": 0.155204
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p4-optimized",
+      "condition": "optimized",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "optimizedHandoffs": [
+        {
+          "role": "architecture-reviewer",
+          "wordCountVerified": false
+        },
+        {
+          "role": "plan-verifier",
+          "wordCountVerified": false
+        }
+      ],
+      "measuredModelRequests": 28,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 515115,
+        "cached_input_tokens": 485936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3959,
+        "reasoning_output_tokens": 0
+      },
+      "estimatedApiEquivalentUsd": 0.146542
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p5-baseline",
+      "condition": "baseline",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "run-plan",
+          "workflow-retro"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "measuredModelRequests": 25,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 432329,
+        "cached_input_tokens": 412613,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3125,
+        "reasoning_output_tokens": 17
+      },
+      "estimatedApiEquivalentUsd": 0.111943
+    },
+    {
+      "series": "post-reset",
+      "attempt": "p5-optimized",
+      "condition": "optimized",
+      "result": "passed",
+      "workflowPassed": true,
+      "quota": false,
+      "evidence": {
+        "rolePass": true,
+        "skillsRead": [
+          "workflow-retro",
+          "run-plan"
+        ],
+        "validGreeting": true,
+        "table": true,
+        "verified": true,
+        "nativeRunCompleted": true
+      },
+      "optimizedHandoffs": [
+        {
+          "role": "architecture-reviewer",
+          "wordCountVerified": false
+        },
+        {
+          "role": "plan-verifier",
+          "wordCountVerified": false
+        }
+      ],
+      "measuredModelRequests": 31,
+      "measuredAgentThreads": 6,
+      "discoveredAgentThreads": 6,
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "observedTokens": {
+        "input_tokens": 561412,
+        "cached_input_tokens": 531691,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4394,
+        "reasoning_output_tokens": 24
+      },
+      "estimatedApiEquivalentUsd": 0.156551
+    }
+  ]
+}

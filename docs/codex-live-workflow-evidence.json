@@ -1,0 +1,106 @@
+{
+  "client": "Codex CLI 0.180.0",
+  "fixtureRevision": "fixture-v1",
+  "scope": "Disposable marketplace stable channel. Live work used separate trusted fixture checkouts and byte-matched copies of the installed skill files.",
+  "phases": [
+    {
+      "stage": "clean",
+      "version": "1.0.0",
+      "releaseCommit": "531e1eb1ee48e9c63659203aed62f30ce73606bc",
+      "stableCommit": "5c78f20ed21fbe9f5f904098f8ee9dc77b8bb980",
+      "stableTree": "b24dd878144231d87eb799f1296f2673d2091643",
+      "runPlanSha256": "05CBC9684BB13737D50174082E096F1885ECE85F9654BFE02B5804C9311F41F6",
+      "verdict": "verified",
+      "criterion": "AC-1",
+      "result": "passed",
+      "observedGreeting": "Hello, engineer!",
+      "greetingBytes": 17,
+      "delegatedRoles": [
+        "spec-creator",
+        "implementation-planner",
+        "implementer",
+        "architecture-reviewer",
+        "plan-verifier"
+      ],
+      "skillsRead": [
+        "run-plan",
+        "workflow-retro"
+      ],
+      "candidateTable": null,
+      "model": "gpt-6.2-sol",
+      "cliTurnUsage": {
+        "input_tokens": 240194,
+        "cached_input_tokens": 220290,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1672,
+        "reasoning_output_tokens": 24
+      }
+    },
+    {
+      "stage": "candidate",
+      "version": "1.1.0",
+      "releaseCommit": "e2d0ca05e8840a8a14150e9dbfaa07fef315ad1a",
+      "stableCommit": "e4a72d0daaf66c55f4a92daf2343f22d1ba02ff5",
+      "stableTree": "edc2ba2e454340f434872777f21cfc359de7c37c",
+      "runPlanSha256": "EA11B10DD435FE32D9601050D610051FE835F1DA02FC8020EAA0626A43BA9AE0",
+      "verdict": "verified",
+      "criterion": "AC-1",
+      "result": "passed",
+      "observedGreeting": "Hello, engineer!",
+      "greetingBytes": 17,
+      "delegatedRoles": [
+        "spec-creator",
+        "implementation-planner",
+        "implementer",
+        "architecture-reviewer",
+        "plan-verifier"
+      ],
+      "skillsRead": [
+        "run-plan",
+        "workflow-retro"
+      ],
+      "candidateTable": "passed",
+      "model": "gpt-6.2-sol",
+      "cliTurnUsage": {
+        "input_tokens": 255641,
+        "cached_input_tokens": 241715,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1586,
+        "reasoning_output_tokens": 26
+      }
+    },
+    {
+      "stage": "rollback",
+      "version": "1.0.0",
+      "releaseCommit": "531e1eb1ee48e9c63659203aed62f30ce73606bc",
+      "stableCommit": "4a9ce35966e3870c8ff3f8f019a403fd9980255d",
+      "stableTree": "b24dd878144231d87eb799f1296f2673d2091643",
+      "runPlanSha256": "05CBC9684BB13737D50174082E096F1885ECE85F9654BFE02B5804C9311F41F6",
+      "verdict": "verified",
+      "criterion": "AC-1",
+      "result": "passed",
+      "observedGreeting": "Hello, engineer!",
+      "greetingBytes": 17,
+      "delegatedRoles": [
+        "spec-creator",
+        "implementation-planner",
+        "implementer",
+        "architecture-reviewer",
+        "plan-verifier"
+      ],
+      "skillsRead": [
+        "run-plan",
+        "workflow-retro"
+      ],
+      "candidateTable": null,
+      "model": "gpt-6.2-sol",
+      "cliTurnUsage": {
+        "input_tokens": 209529,
+        "cached_input_tokens": 189239,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1666,
+        "reasoning_output_tokens": 14
+      }
+    }
+  ]
+}
