@@ -17,6 +17,10 @@ claude plugin eval . --eval-dir plugins/sdd-engineering/evals --ablation none --
 | `namespaces` | The React skill, Researcher, and Architecture Reviewer are invoked under their package namespaces. |
 | `missing-approval` | Run Plan reports a blocked run before delegation or workspace changes. |
 
+## Codex discovery
+
+Run the [manual discovery comparison](discovery.md) separately from the Claude CLI suite.
+
 ## Clean-client smoke test
 
 First validate the local checkout. Run `claude --plugin-dir ./plugins/sdd-engineering --plugin-dir ./plugins/engineering-paved-path --plugin-dir ./plugins/research-tools --plugin-dir ./plugins/architecture-review` and check that the qualified skills and agents are available. For a Git candidate, use a clean profile and follow the [release runbook](../../../docs/release-process.md). Check Claude resolves the three dependencies when you install SDD Engineering. In Codex, install the four packages and copy the six roles as documented in the [suite README](../README.md).

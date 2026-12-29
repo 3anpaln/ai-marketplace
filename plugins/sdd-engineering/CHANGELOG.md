@@ -1,5 +1,9 @@
 # SDD Engineering changelog
 
+## 1.3.0
+
+- Add Fast, Standard and Deep discovery, risk-based questions, testable readiness criteria and focused updates to existing specs. Include repeatable manual eval cases. No new permissions or dependencies.
+
 ## 1.2.0
 
 - Add optional sdd-discovery for purpose-first proposals and focused interviews before Spec Creator. No new dependencies or permissions.

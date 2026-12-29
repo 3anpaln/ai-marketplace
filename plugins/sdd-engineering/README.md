@@ -41,6 +41,16 @@ In Codex, try `$sdd-discovery We want Redis for the dashboard. Help us decide wh
 
 The skill checks the intended outcome, proposes an approach and asks only about consequential gaps. Pass its brief to Spec Creator. Skip discovery when you already have a clear brief. Discovery alone requires no delegated roles or file writes.
 
+Choose a depth in plain language. Standard is the default. High-stakes work defaults to Deep. The targets guide effort, so a clear request can skip questions at any depth.
+
+| Example | When to use | Interview and brief targets |
+| --- | --- | --- |
+| `$sdd-discovery Fast. Review the CSV spec and give only the changes for Excel support.` | Small edits to a known feature | Up to 2 questions, 75 words |
+| `$sdd-discovery Standard. Compare email and in-app reminders for missed appointments.` | Explore a feature with competing options | Up to 5 questions, 150 words |
+| `$sdd-discovery Deep. Define account closure with outstanding balances.` | Irreversible actions or sensitive decisions | Questions as needed, 300 words |
+
+For an existing spec, give its path or paste the text. Expect changes and open decisions only. Ask explicitly for a full rewrite or a saved file. Resolve provisional blockers before treating the brief as ready. Discovery does not authorize implementation.
+
 ## Run a workflow
 
 | Stage | Give the component | Result |
