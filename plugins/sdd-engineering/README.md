@@ -35,6 +35,12 @@ Check that all four appear under `installed` at compatible `1.x` versions. From 
 
 Start from the consuming project. Select the plugins' skills from the skill picker or ask for the installed skill by name. Ask Codex to delegate to the named roles. For non-interactive CLI runs, enable delegation with `codex exec --subagents`. Codex subagents inherit the parent session's sandbox and approvals. The Researcher, Architecture Reviewer, and Plan Verifier are instructed to work read-only. [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 
+## Optional discovery before Spec Creator
+
+In Codex, try `$sdd-discovery We want Redis for the dashboard. Help us decide what to specify.`
+
+The skill checks the intended outcome, proposes an approach and asks only about consequential gaps. Pass its brief to Spec Creator. Skip discovery when you already have a clear brief. Discovery alone requires no delegated roles or file writes.
+
 ## Run a workflow
 
 | Stage | Give the component | Result |
