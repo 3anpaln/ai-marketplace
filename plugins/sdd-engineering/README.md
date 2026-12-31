@@ -51,6 +51,19 @@ Choose a depth in plain language. Standard is the default. High-stakes work defa
 
 For an existing spec, give its path or paste the text. Expect changes and open decisions only. Ask explicitly for a full rewrite or a saved file. Resolve provisional blockers before treating the brief as ready. Discovery does not authorize implementation.
 
+## Investigate a problem or test a change
+
+Use A3 to investigate a gap with competing explanations. Try `$sdd-discovery Use A3 to investigate why upload failures tripled after two releases.` The brief separates observations from hypotheses and proposes a distinguishing check. A routine edit can skip both references.
+
+Use Plan, Do, Check, Act (PDCA) when a change needs a measured trial. Try `$sdd-discovery Plan a PDCA pilot to reduce failed jobs without duplicating charges.`
+
+1. **Plan.** Discovery proposes the comparison, time window and stop rules. Spec Creator and Implementation Planner preserve them alongside the delivery checks.
+2. **Do.** Run Plan requires explicit approval of the revision and pilot scope. Stop on a breached safeguard.
+3. **Check.** Plan Verifier and Run Plan report delivery separately from measured outcomes. A staging pass leaves production impact unknown.
+4. **Act.** Give the completed report and observations to `$workflow-retro`. Review its recommendation to adopt, revise, pause or stop. Send open hypotheses back to discovery. A recommendation grants no rollout authority.
+
+When upgrading Codex from 1.3, compare and refresh all four SDD role files listed above. Restart the session after updating.
+
 ## Run a workflow
 
 | Stage | Give the component | Result |

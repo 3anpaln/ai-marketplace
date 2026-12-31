@@ -1,5 +1,9 @@
 # SDD Engineering changelog
 
+## 1.4.0
+
+- Add optional A3 analysis and PDCA pilot design to discovery. Carry outcome measures and safeguards through planning, approved execution, verification and retrospective. Add five manual cases. No new permissions or dependencies. Refresh all four project role files for Codex.
+
 ## 1.3.0
 
 - Add Fast, Standard and Deep discovery, risk-based questions, testable readiness criteria and focused updates to existing specs. Include repeatable manual eval cases. No new permissions or dependencies.

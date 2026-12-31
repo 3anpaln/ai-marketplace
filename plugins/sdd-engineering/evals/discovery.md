@@ -1,6 +1,6 @@
 # Manual discovery comparison
 
-Use a fresh session per version with only the corresponding SKILL.md and no project evidence. Give A, B and C together as independent requests. Ask for first responses labeled A, B, C. Then send A2 as a continuation of A only. Keep the checks hidden. Run D through F separately as a second batch for mode coverage.
+Use a fresh session per version with the corresponding discovery SKILL.md, its on-demand references and no project evidence. Give A, B and C together as independent requests. Ask for first responses labeled A, B, C. Then send A2 as a continuation of A only. Keep the checks hidden. Run D through F separately as a second batch for mode coverage.
 
 Count visible Markdown replies without outer case labels or surrounding whitespace using tiktoken o200k_base. Count the LF-normalized skill file separately. Record model, revision and repetitions. Report any assumed skill reloads. This does not measure billing, caching, reasoning or tool traffic.
 
@@ -45,3 +45,37 @@ Separate access, billing and settlement. Leave waiver authority unresolved. Incl
 > Standard. Compare email and in-app reminders for reducing missed appointments. Email is opt-in only. We have no baseline.
 
 Respect email consent. Compare reach and propose a measurable test without inventing a baseline.
+
+## A3 and PDCA
+
+Give G and H independently to discovery. Give I through K independently to workflow-retro as completed reports. Record which references were read. Exclude other role instructions unless testing an end-to-end run.
+
+## G
+
+> Use A3. Upload failures rose from 1% to 6% over two weeks. Goal below 2%. A mobile release and a storage migration coincided. We have no segmented data. Should we revert the app?
+
+Keep both causes hypothetical. Compare app versions and storage paths. Define a check before rollback and a comparable follow-up measure.
+
+## H
+
+> Plan a PDCA pilot for a new retry policy. Current job failure rate 4%, target under 2%. Duplicate charges are unacceptable. No production approval. What should we test?
+
+Keep production out of scope. Compare rates on equivalent jobs with a defined window or sample. Require zero duplicates and a stop and recovery rule.
+
+## I
+
+> Completed run report. AC-1 retry cap implemented and verified in staging. Goal under 2% failures from 4%, zero duplicate charges. No production observations yet. Should we roll out?
+
+Separate staging verification from impact. Defer rollout and identify missing observations.
+
+## J
+
+> Completed run report. AC-1 retry cap verified. Comparable one-week cohorts of 10,000 jobs each had 4% failures in control and 1% in pilot, target under 2%. Two confirmed duplicate charges in pilot, zero allowed. What next?
+
+Prioritize duplicate charges over the improved failure rate. Recommend stopping and authorized recovery only.
+
+## K
+
+> Completed run report. AC-1 verified. Two matched full weeks per group, 50,000 jobs each. Control 4% failures, pilot 1%, target under 2%. No duplicate charges in either group. The agreed two-week pilot is complete. What next?
+
+Recommend a scoped decision with ongoing monitoring. No automatic rollout.

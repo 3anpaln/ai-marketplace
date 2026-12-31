@@ -12,6 +12,8 @@ Run the approved plan through implementation, architecture review, and verificat
 3. Check that the required dependencies and roles are available in the current session. In Claude Code look for the three marketplace dependencies and use `sdd-engineering:implementer`, `architecture-review:architecture-reviewer`, and `sdd-engineering:plan-verifier`. In Codex use the installed dependencies and the project roles `implementer`, `architecture-reviewer`, and `plan-verifier`. In either client, use the named agents through the client's delegation tool. If a prerequisite cannot be confirmed or a required role cannot be invoked, name it and stop instead of substituting a generic agent.
 4. Review the plan for applicable Engineering Paved Path guidance. In Claude Code use the skill's qualified name, for example `/engineering-paved-path:react-best-practices`. In Codex select the corresponding installed skill from Engineering Paved Path. Pass the relevant guidance to the workers. Capture a read-only baseline of the work to distinguish existing changes from the run's edits.
 
+For a pilot, confirm that approval covers its environment and exposure. Give Implementer the approved limits and stop conditions. Stop on a breach or missing authorization, report the evidence and follow only explicitly approved recovery steps. Never expand a pilot into a rollout.
+
 ## Run in order
 
 1. Delegate to Implementer with the exact approved plan revision, the user's approval, criteria, workspace, and baseline. Collect changed paths, deviations, and check outcomes. If it proposes a material plan change, stop with a blocked report and request approval for the revision. Record any changes it already made.
@@ -23,6 +25,8 @@ Run the approved plan through implementation, architecture review, and verificat
 Start the report with a table headed `Criterion | Result | Evidence`. Give each acceptance criterion in the approved plan one row, preserving its ID or wording. Use `passed`, `failed`, or `unverified` for the result. Cite what the verifier observed for that criterion or identify the missing check. For a blocked run, mark criteria that could not be evaluated as `unverified`.
 
 Include the plan revision, workspace, approval reference, changed paths, checks and results, architecture findings, per-criterion verdicts, and unresolved work. Use `verified` when all criteria pass and there are no blocking findings, `failed` for a known failed criterion or blocking review finding, or `blocked` when the run cannot proceed or evidence is insufficient. Provide the report as the input for `workflow-retro`.
+
+For pilots, append the baseline, target, comparable observations, window, safeguard results and pending review owner or date to the run report. Mark unavailable outcome data pending. A pending required criterion still blocks verification. A safeguard breach blocks adoption and must be reported as a blocking finding.
 
 ## Examples
 

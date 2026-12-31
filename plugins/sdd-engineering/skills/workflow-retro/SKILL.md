@@ -9,6 +9,8 @@ Use the supplied run report as the primary evidence. Accept an inline report or 
 2. Identify what helped and where a handoff, decision, check, or dependency caused rework. Cite specific entries in the run report. Label inferred causes.
 3. Propose up to three changes. For each, identify the affected stage or component, the action to try, and how a future run could show it helped.
 
+For an outcome target or pilot, include PDCA Check and Act in Outcome. Compare actuals with baseline, target and safeguards over comparable windows. Keep delivery verdict separate. Recommend stopping and following an approved recovery plan on any safeguard breach, even if the target passed. For missing or incomparable observations, defer and specify the next measurement. For a missed target, revisit the hypothesis in discovery. For a supported gain with safeguards met, propose a scoped standard and monitoring. Name the next review or missing owner. Never execute changes or infer rollout approval.
+
 Return Outcome, Observations, and Next-run experiments. Keep the review read-only and present proposals for the user to decide on.
 
 ## Examples
