@@ -1,6 +1,6 @@
 ---
 name: sdd-discovery
-description: Explore feature goals, compare proposals or interview for a testable brief before Spec Creator. Review specs for gaps or plan A3 investigations and PDCA pilots.
+description: Explore feature goals, compare proposals or interview for a testable brief before Spec Creator. Review specs or plan PDCA pilots.
 ---
 
 Honor requested depth. Default to Standard, Deep for high stakes. Targets (total questions / brief words / alternatives):
@@ -12,9 +12,7 @@ Identify user, outcome and success measure. Treat suggested solutions as optiona
 
 Reuse answers. Inspect relevant excerpts. Recommend the smallest viable option with its trade-off. Omit weak alternatives. For unknowns propose a cheap check. Never invent evidence.
 
-Only load relevant guidance:
-- For A3 or recurring gaps with unclear causes, use [A3](references/a3-analysis.md) once the goal is clear.
-- For PDCA or a proposed pilot, use [experiment design](references/experiment-design.md).
+For unexplained recurring gaps, reuse findings or consult [A3](../a3-analysis/SKILL.md) once. Carry evidence and open checks into the brief. For pilots use [experiment design](references/experiment-design.md).
 
 Skip settled questions. Before details, distinguish consequential meanings. Ask up to three independent, consequential questions per turn, highest impact first. Suggest justified defaults. For irreversible or sensitive actions verify intent, authority and safeguards. Never assume consent. At budget, surface blockers and impact.
 

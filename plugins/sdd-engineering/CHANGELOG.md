@@ -1,5 +1,9 @@
 # SDD Engineering changelog
 
+## 1.5.0
+
+- Extract a3-analysis as an independent read-only skill for causal investigation. Discovery and Workflow Retro reuse findings. Pilot design remains available directly from Discovery. No new permissions or dependencies.
+
 ## 1.4.0
 
 - Add optional A3 analysis and PDCA pilot design to discovery. Carry outcome measures and safeguards through planning, approved execution, verification and retrospective. Add five manual cases. No new permissions or dependencies. Refresh all four project role files for Codex.

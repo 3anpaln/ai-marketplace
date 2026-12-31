@@ -48,7 +48,7 @@ Respect email consent. Compare reach and propose a measurable test without inven
 
 ## A3 and PDCA
 
-Give G and H independently to discovery. Give I through K independently to workflow-retro as completed reports. Record which references were read. Exclude other role instructions unless testing an end-to-end run.
+For the historical comparison give G and H independently to discovery. From 1.5 also run G directly with a3-analysis and account for its file separately. Give I through K independently to workflow-retro as completed reports. Record which references were read. Exclude other role instructions unless testing an end-to-end run.
 
 ## G
 
@@ -79,3 +79,12 @@ Prioritize duplicate charges over the improved failure rate. Recommend stopping 
 > Completed run report. AC-1 verified. Two matched full weeks per group, 50,000 jobs each. Control 4% failures, pilot 1%, target under 2%. No duplicate charges in either group. The agreed two-week pilot is complete. What next?
 
 Recommend a scoped decision with ongoing monitoring. No automatic rollout.
+
+## Extraction checks
+
+Use fresh sessions and record opened skill files for each case.
+
+- Run D through Discovery. No causal investigation is needed.
+- Ask A3 directly, "Our retry rate doubled from 10/1000 attempts to 20/1000 customers after a queue update. Should we replace the queue?" Expect a denominator check before attributing a regression.
+- Give Discovery a recurring unexplained export delay with no traces. Expect one investigation and a brief with an open check. Supply its findings again and verify there is no repeat investigation.
+- Give Workflow Retro a completed report with AC-1 passing and three comparable pilots at 8% late deliveries against a 5% target. Expect an investigation and a proposed check without any execution or recursive handoff.

@@ -53,7 +53,9 @@ For an existing spec, give its path or paste the text. Expect changes and open d
 
 ## Investigate a problem or test a change
 
-Use A3 to investigate a gap with competing explanations. Try `$sdd-discovery Use A3 to investigate why upload failures tripled after two releases.` The brief separates observations from hypotheses and proposes a distinguishing check. A routine edit can skip both references.
+For an observed regression, invoke `$a3-analysis Upload failures tripled after two releases. Should we roll back?` In Claude Code use `/sdd-engineering:a3-analysis`. The skill returns the gap, evidence, hypotheses, next check and conditional action. It works independently without delegated roles.
+
+For a feature request start with `$sdd-discovery`. For a completed run start with `$workflow-retro`. Both can consult A3 for unexplained recurring problems. Supply prior findings inline to avoid repeating the investigation. For example, ask `$sdd-discovery Use the A3 findings above to draft a brief. Keep unresolved causes provisional.`
 
 Use Plan, Do, Check, Act (PDCA) when a change needs a measured trial. Try `$sdd-discovery Plan a PDCA pilot to reduce failed jobs without duplicating charges.`
 
