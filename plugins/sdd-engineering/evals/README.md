@@ -17,6 +17,10 @@ claude plugin eval . --eval-dir plugins/sdd-engineering/evals --ablation none --
 | `namespaces` | The React skill, Researcher, and Architecture Reviewer are invoked under their package namespaces. |
 | `missing-approval` | Run Plan reports a blocked run before delegation or workspace changes. |
 
+## Specification review
+
+Run the [review and consistency cases](spec-review.md) separately from the Claude CLI suite.
+
 ## Codex discovery
 
 Run the [manual discovery comparison](discovery.md) separately from the Claude CLI suite.

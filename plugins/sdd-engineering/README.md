@@ -66,16 +66,25 @@ Use Plan, Do, Check, Act (PDCA) when a change needs a measured trial. Try `$sdd-
 
 When upgrading Codex from 1.3, compare and refresh all four SDD role files listed above. Restart the session after updating.
 
+## Review before planning or execution
+
+Use `$spec-review Review spec.md for blocking ambiguities before planning.` In Claude Code use `/sdd-engineering:spec-review`. The review works independently and changes no files.
+
+For a consistency check try `$spec-review Compare spec.md v4 with plan.md and the test report. Show the criterion mapping and identify unsupported claims.` Supply authoritative revisions and identify excerpts. Missing evidence stays unverified. A review cannot approve a plan.
+
+The planner checks coverage even if you skip standalone review. Run Plan stops before delegation on conflicts, missing required criteria or scope drift. An approved plan with self-contained criteria still works without a separate spec. Refresh `.codex/agents/implementation-planner.toml` from this package when upgrading from 1.5.
+
 ## Run a workflow
 
 | Stage | Give the component | Result |
 | --- | --- | --- |
 | Spec Creator | Brief, target workspace, and sources | Spec with acceptance criterion IDs and open questions. Delegate focused evidence gaps to Researcher, then pass the findings back. |
+| Spec Review (optional) | Spec and any related plan or evidence | Readiness, cited gaps and focused corrections. Repeat after planning for a consistency check. |
 | Implementation Planner | Spec and workspace | Ordered implementation plan and the checks for each criterion. Review and explicitly approve the exact revision you want to run. |
 | Run Plan | Approved plan text or path, approval for that revision, and target workspace | Implementer changes the workspace and records checks. Architecture Reviewer examines the change. Plan Verifier traces the result to the plan. The skill returns the verdict, evidence, and unresolved work. |
 | Workflow Retrospective | Completed run report, inline or by path | Observations and proposed experiments for the next run. |
 
-For Claude Code, mention `@agent-sdd-engineering:spec-creator` and `@agent-sdd-engineering:implementation-planner` in the first two stages. Use `/sdd-engineering:run-plan` and `/sdd-engineering:workflow-retro` for the last two. In Codex use the roles `spec-creator` and `implementation-planner`, followed by the `run-plan` and `workflow-retro` skills. Request delegation explicitly when running the workflow in Codex.
+For Claude Code, mention `@agent-sdd-engineering:spec-creator` and `@agent-sdd-engineering:implementation-planner` for specification and planning. Use `/sdd-engineering:run-plan` and `/sdd-engineering:workflow-retro` for the last two. In Codex use the roles `spec-creator` and `implementation-planner`, followed by the `run-plan` and `workflow-retro` skills. Request delegation explicitly when running the workflow in Codex.
 
 For example, give Spec Creator a brief for trimming a profile display name before validation. Ask the planner to cover both padded names and whitespace-only input. After reviewing the result, say “I approve the plan in `profile-name-plan.md` as it currently reads. Use Run Plan in this workspace and delegate to the implementation, architecture-review, and verification roles.” Pass the returned report to Workflow Retrospective.
 

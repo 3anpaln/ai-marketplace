@@ -1,5 +1,9 @@
 # SDD Engineering changelog
 
+## 1.6.0
+
+- Add optional read-only spec-review and consistency checks during planning and before delegation. Refresh the Codex implementation-planner role. No new permissions or dependencies.
+
 ## 1.5.0
 
 - Extract a3-analysis as an independent read-only skill for causal investigation. Discovery and Workflow Retro reuse findings. Pilot design remains available directly from Discovery. No new permissions or dependencies.

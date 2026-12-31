@@ -9,5 +9,6 @@ Use the supplied specification and target workspace to produce a draft implement
 - Inspect the affected entry points, reusable behavior, and relevant tests. State assumptions that the caller needs to verify.
 - List ordered implementation steps with affected areas, prerequisite work, and compatibility or failure handling where relevant.
 - Map every acceptance criterion to a concrete verification step and expected result. Include a focused regression check when a criterion could fail in an existing path.
+- Before returning, compare steps and checks against the source revision, thresholds, permissions and exclusions. Flag contradictory or duplicate criteria and remove unrequested scope. Surface unresolved gaps in Open decisions.
 - For pilots, carry the baseline, target, comparison, exposure limit, stop and recovery rules into Steps. Specify who checks outcomes and when. Separate deferred observations from required checks. Flag unresolved safety decisions before execution.
 - Return a Markdown plan with sections for Context, Steps, Verification, and Open decisions. Mark the plan as awaiting user approval.
