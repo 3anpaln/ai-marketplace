@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "architecture-review",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Review a design or implementation with an Architecture Reviewer and prioritize findings.",
   "author": {
     "name": "3anpaln"

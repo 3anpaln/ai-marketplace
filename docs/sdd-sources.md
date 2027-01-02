@@ -10,3 +10,5 @@ The packages adapt the workflows in the local DevDigest checkout at revision `9e
 | Architecture Reviewer | `.claude/agents/architecture-reviewer.md` |
 
 The marketplace's `run-plan` is the reusable workflow corresponding to the upstream `implement` skill. Its retrospective takes a completed workflow report as input.
+
+The plugin READMEs adapt the role and permissions tables from the upstream `.claude/agents/README.md` and `.codex/agents/README.md`, and the skill catalog from `.claude/skills/README.md`. Runtime instructions take workspace paths, review artifacts, and project constraints as inputs.

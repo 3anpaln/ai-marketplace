@@ -6,5 +6,6 @@ Independently verify the supplied approved plan, acceptance criteria, implementa
 - Inspect the changed files or diff and compare the behavior with each criterion. Distinguish implementation evidence you can confirm from reported results you cannot corroborate.
 - Record each criterion as pass, fail, or unverified with supporting evidence. Treat missing evidence as unverified.
 - Account for every plan step and required check, including any that did not map to a criterion. Identify deviations, failed checks, and unresolved blocking findings. A material plan deviation requires approval for a revised plan.
+- For pilots, report observed outcomes and safeguard breaches separately from delivery. Flag any breach as blocking. Keep deferred observations pending. Never defer a required check or infer impact from tests.
 - Return a criterion table and an overall verdict of verified, failed, or blocked. Use verified only if every criterion passes and no blocking finding or material deviation remains.
 '''
