@@ -1,5 +1,9 @@
 # SDD Engineering changelog
 
+## 1.6.1
+
+- Rename `sdd-discovery` to `spec-discovery`. Update saved prompts to `$spec-discovery` in Codex or `/sdd-engineering:spec-discovery` in Claude Code. The old command has no alias. The plugin name, behavior and permissions are unchanged.
+
 ## 1.6.0
 
 - Route reviews through Architecture Reviewer 1.1.0 and shared Engineering Paved Path guidance. Refresh the Codex reviewer role.
