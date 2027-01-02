@@ -51,6 +51,129 @@ Choose a depth in plain language. Standard is the default. High-stakes work defa
 
 For an existing spec, give its path or paste the text. Expect changes and open decisions only. Ask explicitly for a full rewrite or a saved file. Resolve provisional blockers before treating the brief as ready. Discovery does not authorize implementation.
 
+## Codex discovery demos
+
+Copy one prompt into a session in your project. The replies below illustrate how the conversation might unfold. Actual questions depend on what the project already answers.
+
+### Everyday starting prompt
+
+```text
+$sdd-discovery
+I want to [describe your idea].
+Inspect relevant project context first. Identify the business purpose.
+Challenge my proposed solution if appropriate and recommend the simplest viable approach.
+Ask only questions that materially affect the result.
+Prepare a concise brief for Spec Creator. Do not implement anything yet.
+```
+
+### Fast | Export customers
+
+```text
+$sdd-discovery Fast
+Add CSV export to the existing customer list.
+Reuse existing permissions and filters.
+```
+
+> Should the CSV include all matching customers or only the current page? I recommend all matching customers the user can access, so pagination never silently truncates the export.
+
+### Standard | Brainstorm a loyalty program
+
+```text
+$sdd-discovery Standard
+We want to introduce a customer loyalty program.
+Help me discover requirements and define an MVP.
+```
+
+> Which outcome matters most: repeat purchases, order value or retention?
+
+**Your reply**
+
+```text
+Increase repeat purchases.
+```
+
+> Start with points earned on completed purchases, a visible balance and checkout redemption. A frequent-buyer discount would be simpler to operate. Should points expire? What happens to earned points after a refund?
+
+### Deep | Design tenant authorization
+
+```text
+$sdd-discovery Deep
+We need multi-tenant authorization for our SaaS.
+Inspect the existing architecture first. Challenge assumptions, identify
+security boundaries and compare alternatives with their trade-offs.
+```
+
+Look for a decision about who can access each tenant and tests for both allowed and denied requests. For example, can a member of two tenants switch contexts without seeing the other tenant's records?
+
+### A3 | Investigate a slow dashboard
+
+```text
+$sdd-discovery
+Our dashboard takes 8 seconds to load. We are considering Redis.
+Use A3 analysis to investigate the problem before recommending a solution.
+```
+
+> What load time would users consider acceptable, and under what workload? Trace a representative request across database queries, API calls and rendering before choosing a cache. Redis may help repeated reads, but it adds a freshness decision.
+
+### PDCA | Plan a checkout experiment
+
+```text
+$sdd-discovery Deep
+We want to reduce checkout abandonment from 35% to 25%.
+Design a PDCA experiment with measurable success criteria and rollback conditions.
+```
+
+Expect a proposed comparison with the existing checkout, a definition of abandonment, a review window and a stop rule for payment errors. Review the proposal before authorizing any pilot.
+
+### Full workflow | Subscription cancellation
+
+Send each step separately in the same session. Resolve blocking questions before moving on. This example keeps the spec and plan in chat.
+
+**1. Discover the scope**
+
+```text
+$sdd-discovery
+We need a subscription cancellation feature.
+Investigate existing behavior and prepare a brief for Spec Creator.
+```
+
+**2. Draft the specification**
+
+```text
+Delegate to spec-creator using the discovery brief and the current workspace.
+Produce a specification with acceptance criterion IDs.
+```
+
+**3. Review the requirements**
+
+```text
+$spec-review
+Review the specification above for contradictions, missing business rules
+and untestable acceptance criteria.
+```
+
+**4. Plan the change**
+
+```text
+Delegate to implementation-planner using the revised specification and current workspace.
+Map each acceptance criterion to a check and expected result. Label this draft P1.
+```
+
+**5. Approve and execute** only after reviewing the exact plan. Replace P1 if you revised it. This step can change your workspace.
+
+```text
+$run-plan
+I approve the exact P1 plan above. Execute it in the current workspace.
+Delegate to the implementation, architecture review and verification roles.
+```
+
+**6. Review the completed run**
+
+```text
+$workflow-retro
+Analyze the completed run report above and recommend improvements for the next iteration.
+```
+
 ## Investigate a problem or test a change
 
 For an observed regression, invoke `$a3-analysis Upload failures tripled after two releases. Should we roll back?` In Claude Code use `/sdd-engineering:a3-analysis`. The skill returns the gap, evidence, hypotheses, next check and conditional action. It works independently without delegated roles.
