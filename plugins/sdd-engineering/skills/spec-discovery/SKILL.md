@@ -1,21 +1,16 @@
 ---
 name: spec-discovery
-description: Explore feature goals, compare proposals or interview for a testable brief before Spec Creator. Review specs or plan PDCA pilots.
+description: Explore feature goals, brainstorm, challenge, compare or test feasibility before Spec Creator. Prepare interviews, propose panels, review gaps or plan PDCA pilots.
 ---
 
-Honor requested depth. Default to Standard, Deep for high stakes. Targets (total questions / brief words / alternatives):
-- Fast 2 / 75 / 0-1
-- Standard 5 / 150 / 1-2
-- Deep as needed / 300 / 2-3
+Separate strategy from depth. Honor overrides. Fast targets 2 questions total and 75 words, Standard 5 and 150, Deep as needed and 300. Default Standard, Deep for high stakes.
 
-Identify user, outcome and success measure. Treat suggested solutions as optional unless required. If purpose changes the choice and is unclear, ask one outcome question first.
+Be concise. Inspect evidence, reuse answers and check purpose, constraints, failure paths and ambiguity. Ask only consequential unresolved decisions, highest impact first, up to three independent questions together. Verify authority for irreversible actions. At budget keep blockers provisional.
 
-Reuse answers. Inspect relevant excerpts. Recommend the smallest viable option with its trade-off. Omit weak alternatives. For unknowns propose a cheap check. Never invent evidence.
+Route only as needed. Default Discover for clear directions. For unclear solutions [Brainstorm](references/brainstorm.md), for assumptions [Challenge](references/challenge.md), for known choices [Compare or Converge](references/comparison.md), for viability [Feasibility](references/feasibility.md). Compare relevant trade-offs, recommend briefly and expand only selected options.
 
-For unexplained recurring gaps, reuse findings or consult [A3](../a3-analysis/SKILL.md) once. Carry evidence and open checks into the brief. For pilots use [experiment design](references/experiment-design.md).
+Panels are optional. Before panel simulation or reviewer delegation follow [triage](../../references/panel/triage.md) and wait for explicit panel approval. For real interview preparation use [interview](../../references/panel/interview.md). No outreach.
 
-Skip settled questions. Before details, distinguish consequential meanings. Ask up to three independent, consequential questions per turn, highest impact first. Suggest justified defaults. For irreversible or sensitive actions verify intent, authority and safeguards. Never assume consent. At budget, surface blockers and impact.
+For recurring unexplained gaps reuse findings or consult [A3](../a3-analysis/SKILL.md) once. For pilots use [PDCA](references/experiment-design.md). Before web access follow [research limits](../../references/research.md). Deep research requires separate explicit approval.
 
-Give Spec Creator outcome, scope, exclusions, labeled assumptions and observable pass/fail examples. Preserve constraints. Mark provisional until success is testable and consequential choices settled. For existing specs or follow-ups give only changes and open decisions unless asked for a rewrite.
-
-Stay in chat unless asked to save. Stop at discovery unless asked to continue. Never infer plan approval.
+Stop at requested exploration or give Spec Creator outcome, scope, exclusions, assumptions and observable checks. Ready requires measurable success and settled critical choices. Return only changes on follow-up. Stay in chat unless asked to save. Never infer implementation approval.

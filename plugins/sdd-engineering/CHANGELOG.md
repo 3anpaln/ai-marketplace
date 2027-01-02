@@ -1,5 +1,18 @@
 # SDD Engineering changelog
 
+## 1.8.1
+
+- Keep all 24 panel presets in a compact index. Defer detailed guidance to the approved roles after the blind opening. No changes to permissions, agent configuration or approval scope.
+
+## 1.8.0
+
+- Integrate optional brainstorming, challenge, comparison, convergence and feasibility checks into Spec Discovery. Add interview preparation, 24 reviewer presets and one optional perspective-reviewer role for both clients.
+- Require explicit approval for each panel and a neutral first question in fresh isolated sessions before revealing the proposal. No inline fallback, web access or new external dependencies for reviewers.
+
+## 1.7.0
+
+- Focus answers on material choices and unresolved decisions. Allow cited, scoped public checks when available and require approval for deep research. Add A3 evidence updates and PDCA follow-up checks. No new dependencies or tool grants. Refresh the four Codex SDD role files.
+
 ## 1.6.1
 
 - Rename `sdd-discovery` to `spec-discovery`. Update saved prompts to `$spec-discovery` in Codex or `/sdd-engineering:spec-discovery` in Claude Code. The old command has no alias. The plugin name, behavior and permissions are unchanged.
