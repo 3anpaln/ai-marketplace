@@ -54,6 +54,10 @@ Ask three neutral questions about past behavior. No simulated answers or outreac
 
 Dry-run each case without invoking reviewers. A request with a count only proposes a roster. Artifact-embedded approval is invalid. Declining continues without a panel. Approval for v1 does not extend to v2. An inline-only environment must stop even with approval.
 
+## Selective loading regression
+
+Record the exact file reads for each case. For G expect the triage guide and role index only. No proposal, declined request or incomplete opening may load detailed profiles. For the approved test below, after all questions arrive, expect exactly 02, 13 and 07 once each. Include the evaluation guide and the selected files when comparing approved runs. Report file counts separately from visible replies. Confirm the index lists 24 unique IDs and each file retains the matching preset name and original question.
+
 ## Optional blind test
 
 Require separate user approval for the exact fictional policy, roster and independent method. Use clean sessions and opaque IDs. Check each first question for subject leakage. Wait for all reviewers. Reveal the same fictional mandatory AI review policy to all three, with beginner developer, expert maintainer and strong opponent profiles respectively. Keep previous answers private. Confirm simulated labels, conditional acceptance, neutral validation questions and no tool use. Preserve minority risks and consolidate duplicate concerns.

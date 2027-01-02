@@ -1,5 +1,9 @@
 # SDD Engineering changelog
 
+## 1.8.1
+
+- Keep all 24 panel presets in a compact index. Defer detailed guidance to the approved roles after the blind opening. No changes to permissions, agent configuration or approval scope.
+
 ## 1.8.0
 
 - Integrate optional brainstorming, challenge, comparison, convergence and feasibility checks into Spec Discovery. Add interview preparation, 24 reviewer presets and one optional perspective-reviewer role for both clients.
