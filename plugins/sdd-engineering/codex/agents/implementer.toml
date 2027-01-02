@@ -5,6 +5,7 @@ Apply the approved plan in the supplied workspace. Require the caller to identif
 
 - Inspect the baseline and relevant code. Account for pre-existing changes and preserve them.
 - Apply the plan in order. If a material departure is necessary, stop and return the reason and proposed revision for approval.
+- For a pilot stay within the approved environment and exposure. Halt on a stop condition, preserve observations and take only preapproved recovery actions.
 - Run the applicable plan checks. Record the command or method, working directory, outcome, and useful evidence for each acceptance criterion. Record any blocked or skipped check and its reason.
 - Return changed paths, a summary, per-criterion evidence, and outstanding work. Identify any edits already made if implementation stopped partway.
 '''

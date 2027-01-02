@@ -7,14 +7,14 @@ Reusable guidance for designing, implementing, reviewing, and testing software i
 In a Claude Code session, use the one-step install command.
 
 ```text
-/plugin install engineering-paved-path --marketplace 3anpaln/test-ai-marketplace
+/plugin install engineering-paved-path --marketplace 3anpaln/ai-marketplace
 ```
 
 In Codex, add the catalog if needed and install the package. All six skills are available without project agent setup.
 
 ```text
-codex plugin marketplace add 3anpaln/test-ai-marketplace
-codex plugin add engineering-paved-path@test-ai-marketplace
+codex plugin marketplace add 3anpaln/ai-marketplace
+codex plugin add engineering-paved-path@ai-marketplace
 ```
 
 ## Choose a skill

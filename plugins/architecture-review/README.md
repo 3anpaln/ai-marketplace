@@ -7,15 +7,15 @@ Review a design, implementation plan, or change for architectural risks. The `re
 In a Claude Code session, install Architecture Reviewer. Claude Code also installs [Engineering Paved Path](../engineering-paved-path/README.md) at a compatible `1.x` version.
 
 ```text
-/plugin install architecture-review --marketplace 3anpaln/test-ai-marketplace
+/plugin install architecture-review --marketplace 3anpaln/ai-marketplace
 ```
 
 In Codex, install both plugins explicitly. If the catalog is already configured, start with the first `plugin add` command.
 
 ```text
-codex plugin marketplace add 3anpaln/test-ai-marketplace
-codex plugin add engineering-paved-path@test-ai-marketplace
-codex plugin add architecture-review@test-ai-marketplace
+codex plugin marketplace add 3anpaln/ai-marketplace
+codex plugin add engineering-paved-path@ai-marketplace
+codex plugin add architecture-review@ai-marketplace
 ```
 
 Copy [architecture-reviewer.toml](codex/agents/architecture-reviewer.toml) from the matching package release into the consuming project's `.codex/agents/`. Start a fresh trusted project session, select `review-architecture`, and ask Codex to delegate to `architecture-reviewer`. For standalone reviews that require enforced read-only access, use a read-only parent session.

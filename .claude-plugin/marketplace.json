@@ -1,5 +1,5 @@
 {
-  "name": "test-ai-marketplace",
+  "name": "ai-marketplace",
   "description": "Plugins for spec-driven engineering, research, architecture review, and code review.",
   "owner": { "name": "3anpaln" },
   "plugins": [

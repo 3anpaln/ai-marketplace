@@ -85,8 +85,8 @@ For Codex, use a clean test profile so an existing Git source with the same mark
 
 ```powershell
 codex plugin marketplace add .
-codex plugin add "<name>@test-ai-marketplace"
-codex plugin list --marketplace test-ai-marketplace
+codex plugin add "<name>@ai-marketplace"
+codex plugin list --marketplace ai-marketplace
 ```
 
 Verify the installed version, then start a fresh task and ask Codex to use the skill by name. Run the same success and boundary cases you use for Claude Code. For Review Tools, ask it to use `review-changes` on a synthetic diff with a known regression, then repeat with no revision or diff available. [Codex CLI reference](https://learn.chatgpt.com/docs/cli/reference#codex-plugin)
