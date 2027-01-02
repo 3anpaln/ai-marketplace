@@ -3,6 +3,8 @@ name: run-plan
 description: Execute a user-approved implementation plan and verify the resulting changes.
 ---
 
+Panels are optional. Require explicit approval via [triage](../../references/panel/triage.md) before simulation or reviewer delegation. Keep panels separate from plan execution and approval.
+
 Skip preambles. Keep required sections concise. For material choices compare impact, recommend briefly and state the trade-off. Expand only the selected option. Ask only about unresolved decisions that change the result. Before any web lookup follow [research limits](../../references/research.md). Deep research requires explicit approval, including delegation.
 
 Keep alternatives outside execution. Stop for unresolved material choices. Pass research limits to every delegate. Run the approved plan through implementation, architecture review, and verification. Use the target workspace supplied by the user. Return a run report in the conversation unless the user explicitly requests an output path.

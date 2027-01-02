@@ -3,6 +3,8 @@ name: workflow-retro
 description: Analyze a completed SDD run and propose improvements to the workflow.
 ---
 
+Panels are optional. Require explicit approval via [triage](../../references/panel/triage.md) before simulation or reviewer delegation. Keep simulated concerns separate from evidence.
+
 Skip preambles. Keep required sections concise. For material choices compare impact, recommend briefly and state the trade-off. Expand only the selected option. Ask only about unresolved decisions that change the result. Before any web lookup follow [research limits](../../references/research.md). Deep research requires explicit approval, including delegation.
 
 Require a completed report inline or by path, including failed or blocked runs. If missing or in progress, request the completed report. Work read-only.

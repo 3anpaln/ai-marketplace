@@ -1,5 +1,10 @@
 # SDD Engineering changelog
 
+## 1.8.0
+
+- Integrate optional brainstorming, challenge, comparison, convergence and feasibility checks into Spec Discovery. Add interview preparation, 24 reviewer presets and one optional perspective-reviewer role for both clients.
+- Require explicit approval for each panel and a neutral first question in fresh isolated sessions before revealing the proposal. No inline fallback, web access or new external dependencies for reviewers.
+
 ## 1.7.0
 
 - Focus answers on material choices and unresolved decisions. Allow cited, scoped public checks when available and require approval for deep research. Add A3 evidence updates and PDCA follow-up checks. No new dependencies or tool grants. Refresh the four Codex SDD role files.

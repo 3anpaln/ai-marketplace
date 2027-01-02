@@ -3,6 +3,8 @@ name: a3-analysis
 description: Investigate an observed performance gap, regression or recurring failure with A3. Compare causal explanations before choosing a countermeasure.
 ---
 
+Panels are optional. Require explicit approval via [triage](../../references/panel/triage.md) before simulation or reviewer delegation. Keep simulated concerns separate from evidence.
+
 Work read-only. Reuse existing findings. Lead with the decision. Aim for 120 words. Do not assume operational impact or authority. Omit empty fields.
 
 1. Gap. State who is affected, why now, and the difference between baseline, current and target. Check units, denominators, populations and periods. Challenge invalid comparisons.

@@ -82,6 +82,32 @@ Choose a depth in plain language. Standard is the default. High-stakes work defa
 
 For an existing spec, give its path or paste the text. Expect changes and open decisions only. Ask explicitly for a full rewrite or a saved file. Resolve provisional blockers before treating the brief as ready. Discovery does not authorize implementation.
 
+## Explore a direction
+
+Select a strategy in plain language or let Spec Discovery route by the uncertainty. Fast, Standard and Deep change depth independently. Deep does not authorize research, prototyping or a panel.
+
+| Codex example | Expected result |
+| --- | --- |
+| `$spec-discovery Brainstorm Deep. Reduce repeated PR corrections without paid tooling.` | Explore distinct routes before narrowing scope. |
+| `$spec-discovery Challenge. Should we require AI review before every merge?` | Test assumptions without simulating stakeholders. |
+| `$spec-discovery Compare. Compare lint rules and smaller PRs for style feedback.` | Compare on shared criteria. |
+| `$spec-discovery Feasibility. Can offline edits survive simultaneous changes?` | Propose a bounded check. Execution needs approval. |
+| `$spec-discovery Converge. Pick one of the two options above.` | Recommend a direction and explain the deciding constraint. |
+| `$spec-discovery Interview. Prepare neutral questions for spreadsheet users.` | Draft a guide for real participants without contacting anyone. |
+
+In Claude Code start with `/sdd-engineering:spec-discovery`. Use `Expand option 2 only` to stay on one path. Ask for a brief when ready for Spec Creator.
+
+## Optional blind panel
+
+A panel generates hypotheses for later testing. It cannot establish real user preferences. Ordinary brainstorming, review and implementation work without it.
+
+1. **Propose.** Try `$spec-discovery Panel 3. Review checkout v2 with a beginner, a domain expert and a strong opponent.` Or use `$spec-review Panel` with a supplied spec. Choose from [24 reviewer presets](references/panel/personas.md). Adjust domain knowledge, product familiarity, attitude and motivation separately. Suggested sizes are zero for trivial work, two for narrow decisions, three for ordinary reviews, five for several groups and seven for high impact.
+2. **Decide.** Review the target, revision, method and roster. Say `I approve this exact three-person independent panel for checkout v2 once` or `Skip the panel`. A count or request alone never launches reviewers. Changes and reruns need fresh approval. Independent calls consume additional tokens.
+3. **Blind opening.** The moderator starts a fresh session per reviewer with an opaque ID, experience level and confirmation of approval. Each asks a neutral question before any reviewer sees the proposal. The moderator then sends the same sanitized target and facts plus each person's own profile. No prior discussion, preferred solution or peer answers. This isolates session context, not general model knowledge.
+4. **Synthesize.** Review material disagreements, critical minority risks and a question to test with actual users. Findings grant no authority to implement, contact people or conduct deep research.
+
+**Setup.** Codex users who want panels copy [perspective-reviewer.toml](codex/agents/perspective-reviewer.toml) into the consuming project's `.codex/agents/` and restart. Claude Code uses [sdd-engineering:perspective-reviewer](agents/perspective-reviewer.md). Both require fresh sessions without inherited project context and a separate follow-up to each reviewer. If unavailable, skip the panel and request an interview guide. The guardrails are agent instructions. Use a clean workspace when the client normally injects project details.
+
 ## Codex discovery demos
 
 Copy one prompt into a session in your project. The replies below illustrate how the conversation might unfold. Actual questions depend on what the project already answers.
