@@ -1,4 +1,10 @@
-# Manual discovery comparison
+# Manual Spec Discovery comparison
+
+## Invocation check
+
+In a fresh session with SDD Engineering 1.6.1, run case D using `$spec-discovery` in Codex or `/sdd-engineering:spec-discovery` in Claude Code. Confirm the client resolves the [renamed skill](../skills/spec-discovery/SKILL.md) once. Run H separately and verify the skill can load its [pilot guide](../skills/spec-discovery/references/experiment-design.md). Check that the plugin ID stays `sdd-engineering`.
+
+## Comparison procedure
 
 Use a fresh session per version with the corresponding discovery SKILL.md, its on-demand references and no project evidence. Give A, B and C together as independent requests. Ask for first responses labeled A, B, C. Then send A2 as a continuation of A only. Keep the checks hidden. Run D through F separately as a second batch for mode coverage.
 

@@ -1,5 +1,5 @@
 ---
-name: sdd-discovery
+name: spec-discovery
 description: Explore feature goals, compare proposals or interview for a testable brief before Spec Creator. Review specs or plan PDCA pilots.
 ---
 

@@ -49,7 +49,9 @@ Start from the consuming project. Select the plugins' skills from the skill pick
 
 ## Optional discovery before Spec Creator
 
-In Codex, try `$sdd-discovery We want Redis for the dashboard. Help us decide what to specify.`
+Use `$spec-discovery` in Codex or `/sdd-engineering:spec-discovery` in Claude Code. The plugin remains `sdd-engineering`.
+
+In Codex, try `$spec-discovery We want Redis for the dashboard. Help us decide what to specify.`
 
 The skill checks the intended outcome, proposes an approach and asks only about consequential gaps. Pass its brief to Spec Creator. Skip discovery when you already have a clear brief. Discovery alone requires no delegated roles or file writes.
 
@@ -57,9 +59,9 @@ Choose a depth in plain language. Standard is the default. High-stakes work defa
 
 | Example | When to use | Interview and brief targets |
 | --- | --- | --- |
-| `$sdd-discovery Fast. Review the CSV spec and give only the changes for Excel support.` | Small edits to a known feature | Up to 2 questions, 75 words |
-| `$sdd-discovery Standard. Compare email and in-app reminders for missed appointments.` | Explore a feature with competing options | Up to 5 questions, 150 words |
-| `$sdd-discovery Deep. Define account closure with outstanding balances.` | Irreversible actions or sensitive decisions | Questions as needed, 300 words |
+| `$spec-discovery Fast. Review the CSV spec and give only the changes for Excel support.` | Small edits to a known feature | Up to 2 questions, 75 words |
+| `$spec-discovery Standard. Compare email and in-app reminders for missed appointments.` | Explore a feature with competing options | Up to 5 questions, 150 words |
+| `$spec-discovery Deep. Define account closure with outstanding balances.` | Irreversible actions or sensitive decisions | Questions as needed, 300 words |
 
 For an existing spec, give its path or paste the text. Expect changes and open decisions only. Ask explicitly for a full rewrite or a saved file. Resolve provisional blockers before treating the brief as ready. Discovery does not authorize implementation.
 
@@ -70,7 +72,7 @@ Copy one prompt into a session in your project. The replies below illustrate how
 ### Everyday starting prompt
 
 ```text
-$sdd-discovery
+$spec-discovery
 I want to [describe your idea].
 Inspect relevant project context first. Identify the business purpose.
 Challenge my proposed solution if appropriate and recommend the simplest viable approach.
@@ -81,7 +83,7 @@ Prepare a concise brief for Spec Creator. Do not implement anything yet.
 ### Fast | Export customers
 
 ```text
-$sdd-discovery Fast
+$spec-discovery Fast
 Add CSV export to the existing customer list.
 Reuse existing permissions and filters.
 ```
@@ -91,7 +93,7 @@ Reuse existing permissions and filters.
 ### Standard | Brainstorm a loyalty program
 
 ```text
-$sdd-discovery Standard
+$spec-discovery Standard
 We want to introduce a customer loyalty program.
 Help me discover requirements and define an MVP.
 ```
@@ -109,7 +111,7 @@ Increase repeat purchases.
 ### Deep | Design tenant authorization
 
 ```text
-$sdd-discovery Deep
+$spec-discovery Deep
 We need multi-tenant authorization for our SaaS.
 Inspect the existing architecture first. Challenge assumptions, identify
 security boundaries and compare alternatives with their trade-offs.
@@ -120,7 +122,7 @@ Look for a decision about who can access each tenant and tests for both allowed 
 ### A3 | Investigate a slow dashboard
 
 ```text
-$sdd-discovery
+$spec-discovery
 Our dashboard takes 8 seconds to load. We are considering Redis.
 Use A3 analysis to investigate the problem before recommending a solution.
 ```
@@ -130,7 +132,7 @@ Use A3 analysis to investigate the problem before recommending a solution.
 ### PDCA | Plan a checkout experiment
 
 ```text
-$sdd-discovery Deep
+$spec-discovery Deep
 We want to reduce checkout abandonment from 35% to 25%.
 Design a PDCA experiment with measurable success criteria and rollback conditions.
 ```
@@ -144,7 +146,7 @@ Send each step separately in the same session. Resolve blocking questions before
 **1. Discover the scope**
 
 ```text
-$sdd-discovery
+$spec-discovery
 We need a subscription cancellation feature.
 Investigate existing behavior and prepare a brief for Spec Creator.
 ```
@@ -190,9 +192,9 @@ Analyze the completed run report above and recommend improvements for the next i
 
 For an observed regression, invoke `$a3-analysis Upload failures tripled after two releases. Should we roll back?` In Claude Code use `/sdd-engineering:a3-analysis`. The skill returns the gap, evidence, hypotheses, next check and conditional action. It works independently without delegated roles.
 
-For a feature request start with `$sdd-discovery`. For a completed run start with `$workflow-retro`. Both can consult A3 for unexplained recurring problems. Supply prior findings inline to avoid repeating the investigation. For example, ask `$sdd-discovery Use the A3 findings above to draft a brief. Keep unresolved causes provisional.`
+For a feature request start with `$spec-discovery`. For a completed run start with `$workflow-retro`. Both can consult A3 for unexplained recurring problems. Supply prior findings inline to avoid repeating the investigation. For example, ask `$spec-discovery Use the A3 findings above to draft a brief. Keep unresolved causes provisional.`
 
-Use Plan, Do, Check, Act (PDCA) when a change needs a measured trial. Try `$sdd-discovery Plan a PDCA pilot to reduce failed jobs without duplicating charges.`
+Use Plan, Do, Check, Act (PDCA) when a change needs a measured trial. Try `$spec-discovery Plan a PDCA pilot to reduce failed jobs without duplicating charges.`
 
 1. **Plan.** Discovery proposes the comparison, time window and stop rules. Spec Creator and Implementation Planner preserve them alongside the delivery checks.
 2. **Do.** Run Plan requires explicit approval of the revision and pilot scope. Stop on a breached safeguard.

@@ -21,9 +21,9 @@ claude plugin eval . --eval-dir plugins/sdd-engineering/evals --ablation none --
 
 Run the [review and consistency cases](spec-review.md) separately from the Claude CLI suite.
 
-## Codex discovery
+## Spec Discovery
 
-Run the [manual discovery comparison](discovery.md) separately from the Claude CLI suite.
+Run the [manual Spec Discovery comparison](spec-discovery.md) separately from the Claude CLI suite.
 
 ## Clean-client smoke test
 
