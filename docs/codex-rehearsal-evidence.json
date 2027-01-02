@@ -1,0 +1,113 @@
+{
+  "client": "Codex CLI 0.180.0",
+  "consumerCommit": "c342c6202640c4404218ab2c25b503e4078830db",
+  "scope": "Separate project, isolated profile, and disposable Git stable remote",
+  "verification": "Plugin list, fresh app-server skills/list, and cached skill comparison against each release tag",
+  "stages": [
+    {
+      "stage": "01",
+      "stableCommit": "531e1eb1ee48e9c63659203aed62f30ce73606bc",
+      "releaseCommit": "531e1eb1ee48e9c63659203aed62f30ce73606bc",
+      "tree": "b24dd878144231d87eb799f1296f2673d2091643",
+      "plugins": [
+        {
+          "pluginId": "sdd-engineering@ai-marketplace",
+          "version": "1.0.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "engineering-paved-path@ai-marketplace",
+          "version": "1.0.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "research-tools@ai-marketplace",
+          "version": "1.1.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "architecture-review@ai-marketplace",
+          "version": "1.0.0",
+          "installed": true,
+          "enabled": true
+        }
+      ],
+      "runtimeSkill": "sdd-engineering:run-plan",
+      "runtimeVersion": "1.0.0",
+      "runtimeSkillMatchesTag": true
+    },
+    {
+      "stage": "02",
+      "stableCommit": "0980520d8e902021afc3b682ea36cba013f4d94a",
+      "releaseCommit": "e2d0ca05e8840a8a14150e9dbfaa07fef315ad1a",
+      "tree": "edc2ba2e454340f434872777f21cfc359de7c37c",
+      "plugins": [
+        {
+          "pluginId": "sdd-engineering@ai-marketplace",
+          "version": "1.1.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "engineering-paved-path@ai-marketplace",
+          "version": "1.0.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "research-tools@ai-marketplace",
+          "version": "1.1.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "architecture-review@ai-marketplace",
+          "version": "1.0.0",
+          "installed": true,
+          "enabled": true
+        }
+      ],
+      "runtimeSkill": "sdd-engineering:run-plan",
+      "runtimeVersion": "1.1.0",
+      "runtimeSkillMatchesTag": true
+    },
+    {
+      "stage": "03",
+      "stableCommit": "5c78f20ed21fbe9f5f904098f8ee9dc77b8bb980",
+      "releaseCommit": "531e1eb1ee48e9c63659203aed62f30ce73606bc",
+      "tree": "b24dd878144231d87eb799f1296f2673d2091643",
+      "plugins": [
+        {
+          "pluginId": "sdd-engineering@ai-marketplace",
+          "version": "1.0.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "engineering-paved-path@ai-marketplace",
+          "version": "1.0.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "research-tools@ai-marketplace",
+          "version": "1.1.0",
+          "installed": true,
+          "enabled": true
+        },
+        {
+          "pluginId": "architecture-review@ai-marketplace",
+          "version": "1.0.0",
+          "installed": true,
+          "enabled": true
+        }
+      ],
+      "runtimeSkill": "sdd-engineering:run-plan",
+      "runtimeVersion": "1.0.0",
+      "runtimeSkillMatchesTag": true
+    }
+  ]
+}

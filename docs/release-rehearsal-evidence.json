@@ -1,0 +1,158 @@
+{
+  "consumerCommit": "8d8e2c48a67e257bc1e074c2cea5cb0a1109b09a",
+  "transport": "Disposable Git remote and isolated Claude Code profile",
+  "pluginListAndSnapshotChecks": [
+    {
+      "stage": "01-clean-install",
+      "stableCommit": "531e1eb1ee48e9c63659203aed62f30ce73606bc",
+      "releaseCommit": "531e1eb1ee48e9c63659203aed62f30ce73606bc",
+      "tree": "b24dd878144231d87eb799f1296f2673d2091643",
+      "installedRunPlanMatchesTag": true,
+      "plugins": [
+        {
+          "id": "sdd-engineering@ai-marketplace",
+          "cliVersion": "1.0.0",
+          "manifestVersion": "1.0.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "engineering-paved-path@ai-marketplace",
+          "cliVersion": "1.0.0-531e1eb1ee48",
+          "manifestVersion": "1.0.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "research-tools@ai-marketplace",
+          "cliVersion": "1.1.0-531e1eb1ee48",
+          "manifestVersion": "1.1.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "architecture-review@ai-marketplace",
+          "cliVersion": "1.0.0-531e1eb1ee48",
+          "manifestVersion": "1.0.0",
+          "enabled": true,
+          "scope": "project"
+        }
+      ]
+    },
+    {
+      "stage": "02-upgrade",
+      "stableCommit": "8628994a9edde31f25d3a822c06983664b95a72e",
+      "releaseCommit": "33f19e9ce78d75adfb2dbbc160ddc199b7d114b3",
+      "tree": "81d4da43427e8f671b254e8620f5c828e0f2ae96",
+      "installedRunPlanMatchesTag": true,
+      "plugins": [
+        {
+          "id": "sdd-engineering@ai-marketplace",
+          "cliVersion": "1.1.0",
+          "manifestVersion": "1.1.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "engineering-paved-path@ai-marketplace",
+          "cliVersion": "1.0.0-531e1eb1ee48",
+          "manifestVersion": "1.0.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "research-tools@ai-marketplace",
+          "cliVersion": "1.1.0-531e1eb1ee48",
+          "manifestVersion": "1.1.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "architecture-review@ai-marketplace",
+          "cliVersion": "1.0.0-531e1eb1ee48",
+          "manifestVersion": "1.0.0",
+          "enabled": true,
+          "scope": "project"
+        }
+      ]
+    },
+    {
+      "stage": "03-rollback",
+      "stableCommit": "c0f1b3034a008fb475cff02eaf61d1b909999cdf",
+      "releaseCommit": "531e1eb1ee48e9c63659203aed62f30ce73606bc",
+      "tree": "b24dd878144231d87eb799f1296f2673d2091643",
+      "installedRunPlanMatchesTag": true,
+      "plugins": [
+        {
+          "id": "sdd-engineering@ai-marketplace",
+          "cliVersion": "1.0.0",
+          "manifestVersion": "1.0.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "engineering-paved-path@ai-marketplace",
+          "cliVersion": "1.0.0-531e1eb1ee48",
+          "manifestVersion": "1.0.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "research-tools@ai-marketplace",
+          "cliVersion": "1.1.0-531e1eb1ee48",
+          "manifestVersion": "1.1.0",
+          "enabled": true,
+          "scope": "project"
+        },
+        {
+          "id": "architecture-review@ai-marketplace",
+          "cliVersion": "1.0.0-531e1eb1ee48",
+          "manifestVersion": "1.0.0",
+          "enabled": true,
+          "scope": "project"
+        }
+      ]
+    }
+  ],
+  "sessionInitializationReplay": [
+    {
+      "stage": "baseline",
+      "stableCommit": "c0f1b3034a008fb475cff02eaf61d1b909999cdf",
+      "tree": "b24dd878144231d87eb799f1296f2673d2091643",
+      "startup": {
+        "name": "sdd-engineering",
+        "version": "1.0.0",
+        "source": "sdd-engineering@ai-marketplace",
+        "skill": "sdd-engineering:run-plan",
+        "claudeCode": "2.1.358"
+      },
+      "workflowStatus": "blocked: Claude Code authentication"
+    },
+    {
+      "stage": "upgrade",
+      "stableCommit": "58c428ef3d5e4826cbf91f82028d1a9b93662a2b",
+      "tree": "81d4da43427e8f671b254e8620f5c828e0f2ae96",
+      "startup": {
+        "name": "sdd-engineering",
+        "version": "1.1.0",
+        "source": "sdd-engineering@ai-marketplace",
+        "skill": "sdd-engineering:run-plan",
+        "claudeCode": "2.1.358"
+      },
+      "workflowStatus": "blocked: Claude Code authentication"
+    },
+    {
+      "stage": "rollback",
+      "stableCommit": "c98a404c0bf97e520ba2ec8b04a6bdb7f836c313",
+      "tree": "b24dd878144231d87eb799f1296f2673d2091643",
+      "startup": {
+        "name": "sdd-engineering",
+        "version": "1.0.0",
+        "source": "sdd-engineering@ai-marketplace",
+        "skill": "sdd-engineering:run-plan",
+        "claudeCode": "2.1.358"
+      },
+      "workflowStatus": "blocked: Claude Code authentication"
+    }
+  ]
+}
