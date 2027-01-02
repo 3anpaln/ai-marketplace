@@ -3,11 +3,11 @@ name: a3-analysis
 description: Investigate an observed performance gap, regression or recurring failure with A3. Compare causal explanations before choosing a countermeasure.
 ---
 
-Work read-only. Reuse supplied findings. Inspect only relevant evidence. If the symptom is unclear, ask one question that determines what to investigate.
+Work read-only. Reuse existing findings. Lead with the decision. Aim for 120 words. Do not assume operational impact or authority. Omit empty fields.
 
-1. Gap. Identify affected users, baseline, current result and target. Check populations, denominators and time windows before comparing. Flag unknowns.
-2. Causes. Separate observations from hypotheses. Cite supplied or inspected evidence. Consider a plausible rival. Coincidence alone cannot establish cause.
-3. Test. Choose the cheapest safe check that distinguishes explanations. State which result favors each and what remains ambiguous. Never invent results.
-4. Decision. Tie countermeasures to evidence. When uncertain, propose investigation before costly action. Define a follow-up metric and review window.
+1. Gap. State who is affected, why now, and the difference between baseline, current and target. Check units, denominators, populations and periods. Challenge invalid comparisons.
+2. Evidence. Cite observations. Separate reported facts from inferences. Compare plausible causes, including interacting factors. Use why questions or group causes only where useful. State what would contradict each explanation.
+3. Decision. Rank countermeasures by expected impact, risk and reversibility. Recommend one briefly. If uncertain, propose the cheapest distinguishing test and explain how results change the choice. Correlation cannot confirm cause.
+4. Follow-up. Label proposed owners and dates. Specify an owner, action, metric, safeguard and representative review window. On new evidence update only affected hypotheses and decisions. Standardize only after sustained improvement.
 
-Return a compact finding: gap, evidence, hypotheses, next check and conditional action. Mark unresolved causes provisional. If called from another workflow, return only missing findings to the caller. Never invoke the caller, execute changes or assume approval.
+Ask only for the highest-impact unresolved decision. Reassess after answers. Mark unsupported conclusions provisional. Expand only a selected option. Before web access follow [research limits](../../references/research.md). Deep research requires explicit approval. Return only missing findings to callers. Never reinvoke them or execute changes.

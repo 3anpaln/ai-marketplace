@@ -3,17 +3,19 @@ name: workflow-retro
 description: Analyze a completed SDD run and propose improvements to the workflow.
 ---
 
-Use the supplied run report as the primary evidence. Accept an inline report or a readable file in the target workspace. A completed run may have a verified, failed, or blocked outcome. If the report is missing or the run is still in progress, identify the missing evidence and wait for a completed report.
+Skip preambles. Keep required sections concise. For material choices compare impact, recommend briefly and state the trade-off. Expand only the selected option. Ask only about unresolved decisions that change the result. Before any web lookup follow [research limits](../../references/research.md). Deep research requires explicit approval, including delegation.
 
-1. Summarize the outcome and the observed sequence of specification, planning, implementation, review, and verification. Mark gaps in the record.
-2. Identify what helped and where a handoff, decision, check, or dependency caused rework. Cite specific entries in the run report. Label inferred causes.
-3. Propose up to three changes. For each, identify the affected stage or component, the action to try, and how a future run could show it helped.
+Require a completed report inline or by path, including failed or blocked runs. If missing or in progress, request the completed report. Work read-only.
 
-For an outcome target or pilot, include PDCA Check and Act in Outcome. Compare actuals with baseline, target and safeguards over comparable windows. Keep delivery verdict separate. Recommend stopping and following an approved recovery plan on any safeguard breach, even if the target passed. For missing or incomparable observations, defer and specify the next measurement. For recurring unexplained misses, reuse findings or consult [A3](../a3-analysis/SKILL.md) once. Include its next check in Next-run experiments. For a single miss, revisit the hypothesis. For a supported gain with safeguards met, propose a scoped standard and monitoring. Name the next review or missing owner. Never execute changes or infer rollout approval.
+**Outcome** Give the verdict. For PDCA identify the last evidenced phase. Check actual execution against plan and flag deviations. Separate delivery from measured impact. Compare baseline, target, results and safeguards over comparable windows.
 
-Return Outcome, Observations, and Next-run experiments. Keep the review read-only and present proposals for the user to decide on.
+**Observations** Cite report entries for sequence, gaps, helpful decisions and rework. Label inferred causes.
 
-## Examples
+**Next-run experiments** Propose up to three changes, each with stage, action and measurable check. State the next decision, owner and review timing when relevant.
 
-- A run revealed that an acceptance criterion had no test. Recommend adding the missing mapping during planning and checking it before the next approval.
-- A run report is absent. Ask for the report or its path before proposing changes.
+- Stop on safeguard breach and recommend approved recovery even when the target passed.
+- Defer for missing or incomparable results. Specify the missing measurement.
+- For a miss revise one hypothesis. For recurring unexplained misses reuse findings or consult [A3](../a3-analysis/SKILL.md) once and include its next check.
+- For supported gains propose a scoped standard, monitoring and rollback trigger.
+
+Never execute changes or infer adoption approval.

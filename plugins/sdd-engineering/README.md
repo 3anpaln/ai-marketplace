@@ -47,6 +47,23 @@ Check that all four appear under `installed` and that their versions satisfy the
 
 Start from the consuming project. Select the plugins' skills from the skill picker or ask for the installed skill by name. Ask Codex to delegate to the named roles. For non-interactive CLI runs, enable delegation with `codex exec --subagents`. Codex subagents inherit the parent session's sandbox and approvals. The Researcher, Architecture Reviewer, and Plan Verifier are instructed to work read-only. [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 
+## Concise answers and research
+
+Ask for a decision, the options that affect it and the main trade-off. Select an option by number to expand only that path. Selection does not authorize implementation. A clear request needs no interview. If a missing decision changes the result, the skill asks for it and keeps the affected conclusion provisional.
+
+```text
+$spec-discovery Compare disabling downloads with deleting stored exports.
+Keep each option to one line. Recommend one and identify the deciding constraint.
+```
+
+A follow-up might be `Expand option 2 only. Include failure cases.`
+
+The [research rules](references/research.md) apply to all five skills. A focused check of a public fact can use an available web tool and must cite the source. Use `workspace only` to prohibit web access. Private material stays local. If no lookup tool is available, the answer identifies what remains unknown.
+
+**Deep mode controls interview depth.** A broad web investigation needs separate explicit approval for its question, scope and search limit. Delegating to Researcher carries the same limits. If you decline, the skills continue from available evidence. These are instructions for the agent, not an operating-system permission control.
+
+For A3, ask `$a3-analysis Compare likely causes and tell me what evidence would change the recommendation.` For PDCA, ask `$workflow-retro Compare this completed pilot with the plan and give the next decision.` Include the completed report for the retrospective. Neither request authorizes a rollout.
+
 ## Optional discovery before Spec Creator
 
 Use `$spec-discovery` in Codex or `/sdd-engineering:spec-discovery` in Claude Code. The plugin remains `sdd-engineering`.

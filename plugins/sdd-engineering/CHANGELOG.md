@@ -1,5 +1,9 @@
 # SDD Engineering changelog
 
+## 1.7.0
+
+- Focus answers on material choices and unresolved decisions. Allow cited, scoped public checks when available and require approval for deep research. Add A3 evidence updates and PDCA follow-up checks. No new dependencies or tool grants. Refresh the four Codex SDD role files.
+
 ## 1.6.1
 
 - Rename `sdd-discovery` to `spec-discovery`. Update saved prompts to `$spec-discovery` in Codex or `/sdd-engineering:spec-discovery` in Claude Code. The old command has no alias. The plugin name, behavior and permissions are unchanged.

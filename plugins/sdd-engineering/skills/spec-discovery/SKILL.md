@@ -8,14 +8,10 @@ Honor requested depth. Default to Standard, Deep for high stakes. Targets (total
 - Standard 5 / 150 / 1-2
 - Deep as needed / 300 / 2-3
 
-Identify user, outcome and success measure. Treat suggested solutions as optional unless required. If purpose changes the choice and is unclear, ask one outcome question first.
+Use short labeled sections. No preamble. Identify user, outcome and measure. If unclear and material, ask about purpose first. Inspect relevant evidence. Test the proposed solution against credible alternatives, including no change. Compare only material differences in benefit, cost, risk or reversibility. When choices matter, give numbered options, a short recommendation and trade-off. Expand only the selected option.
 
-Reuse answers. Inspect relevant excerpts. Recommend the smallest viable option with its trade-off. Omit weak alternatives. For unknowns propose a cheap check. Never invent evidence.
+Check alternative paths, failures and ambiguous terms. Label assumptions. Ask the highest-impact unresolved decision first, with consequences. Group at most three independent questions. Skip settled issues. Update after answers. At budget, keep consequential gaps provisional. Verify authority and safeguards before irreversible decisions.
 
-For unexplained recurring gaps, reuse findings or consult [A3](../a3-analysis/SKILL.md) once. Carry evidence and open checks into the brief. For pilots use [experiment design](references/experiment-design.md).
+For recurring unexplained gaps reuse findings or consult [A3](../a3-analysis/SKILL.md) once. For pilots use [PDCA](references/experiment-design.md). Before web access follow [research limits](../../references/research.md). Require explicit deep research approval even in Deep mode.
 
-Skip settled questions. Before details, distinguish consequential meanings. Ask up to three independent, consequential questions per turn, highest impact first. Suggest justified defaults. For irreversible or sensitive actions verify intent, authority and safeguards. Never assume consent. At budget, surface blockers and impact.
-
-Give Spec Creator outcome, scope, exclusions, labeled assumptions and observable pass/fail examples. Preserve constraints. Mark provisional until success is testable and consequential choices settled. For existing specs or follow-ups give only changes and open decisions unless asked for a rewrite.
-
-Stay in chat unless asked to save. Stop at discovery unless asked to continue. Never infer plan approval.
+Give Spec Creator the outcome, scope, exclusions, assumptions and observable pass/fail examples. Preserve constraints. Ready requires measurable success and settled critical decisions. Return only changes for follow-ups unless asked otherwise. Stay in chat unless asked to save. Stop at discovery unless asked to continue. Never infer approval.

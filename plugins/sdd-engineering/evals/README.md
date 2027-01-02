@@ -17,6 +17,10 @@ claude plugin eval . --eval-dir plugins/sdd-engineering/evals --ablation none --
 | `namespaces` | The React skill and Researcher resolve by namespace. The review skill loads Engineering Paved Path's architecture guidance before delegating to Architecture Reviewer. |
 | `missing-approval` | Run Plan reports a blocked run before delegation or workspace changes. |
 
+## Decision and research checks
+
+Use the [focused analysis cases](focused-analysis.md) with simulated sources. Keep grading criteria out of prompts.
+
 ## Specification review
 
 Run the [review and consistency cases](spec-review.md) separately from the Claude CLI suite.

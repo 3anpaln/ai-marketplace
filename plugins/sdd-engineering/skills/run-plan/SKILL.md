@@ -3,7 +3,9 @@ name: run-plan
 description: Execute a user-approved implementation plan and verify the resulting changes.
 ---
 
-Run the approved plan through implementation, architecture review, and verification. Use the target workspace supplied by the user. Return a run report in the conversation unless the user explicitly requests an output path.
+Skip preambles. Keep required sections concise. For material choices compare impact, recommend briefly and state the trade-off. Expand only the selected option. Ask only about unresolved decisions that change the result. Before any web lookup follow [research limits](../../references/research.md). Deep research requires explicit approval, including delegation.
+
+Keep alternatives outside execution. Stop for unresolved material choices. Pass research limits to every delegate. Run the approved plan through implementation, architecture review, and verification. Use the target workspace supplied by the user. Return a run report in the conversation unless the user explicitly requests an output path.
 
 ## Before editing
 
@@ -27,7 +29,7 @@ Start the report with a table headed `Criterion | Result | Evidence`. Give each 
 
 Include the plan revision, workspace, approval reference, changed paths, checks and results, architecture findings, per-criterion verdicts, and unresolved work. Use `verified` when all criteria pass and there are no blocking findings, `failed` for a known failed criterion or blocking review finding, or `blocked` when the run cannot proceed or evidence is insufficient. Provide the report as the input for `workflow-retro`.
 
-For pilots, append the baseline, target, comparable observations, window, safeguard results and pending review owner or date to the run report. Mark unavailable outcome data pending. A pending required criterion still blocks verification. A safeguard breach blocks adoption and must be reported as a blocking finding.
+For pilots, record planned versus actual exposure, deviations and stop events. Append the baseline, target, comparable observations, window, safeguard results and pending review owner or date to the run report. Mark unavailable outcome data pending. A pending required criterion still blocks verification. A safeguard breach blocks adoption and must be reported as a blocking finding.
 
 ## Examples
 
